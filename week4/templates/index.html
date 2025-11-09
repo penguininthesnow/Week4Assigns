@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <script src="/static/script.js" defer></script>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    
+    <div class="form-container">
+        <h1>歡迎光臨，請輸入信箱密碼</h1>
+        <h2>登入系統</h2>
+        <form id="loginForm" method="POST" action="/login">
+            <label>
+                信箱
+                <input type="text" name="email">
+            </label>
+            <br><br>
+
+            <label>
+                密碼
+                <input type="password" name="password">
+            </label>
+            <br><br>
+
+            <label class="checkbox-wrap">
+                同意條款<input type="checkbox" id="agreeBox"> 
+            </label>
+            <br><br>
+
+            <button type="submit">登入</button>    
+        </form>
+    </div>
+
+    <hr class="divider">  <!-- 水平橫線!-->
+
+    <div  class="hotel-container">
+        <h2>取得旅館的資訊</h2>
+        <form id="hotelForm">
+            <label>
+                編號
+                <input type="text" id="hotelIdInput">
+            </label>
+            <br><br>
+            <button type="submit">取得</button>
+        </form>    
+    </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Hotel Info</title>
+</head>
+<body>
+    {% if hotel %}
+        <h1>旅館的資訊</h1>
+        <div class="info">
+            <p> {{ hotel.name_ch }}、</p>
+            <p> {{ hotel.name_en }}、</p>
+            <p> {{ hotel.phone }}</p>
+        </div>
+    {% else %}
+        <h1>旅館的資訊</h1>
+        <h2>查詢不到相關資料</h2>
+    {% endif %}
+    <a href="/">返回首頁</a>  
+</body>
+</html>

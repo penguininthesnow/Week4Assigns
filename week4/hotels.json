@@ -1,0 +1,3722 @@
+[
+  {
+    "id": 216,
+    "name_ch": "帛堯初見輕旅",
+    "name_en": "C.J inn",
+    "phone": "02-23886813"
+  },
+  {
+    "id": 512,
+    "name_ch": "台北君悅酒店",
+    "name_en": "Grand Hyatt Taipei",
+    "phone": "02-27201234"
+  },
+  {
+    "id": 609,
+    "name_ch": "華宮旅社",
+    "name_en": "HUAKUNG HOTEL",
+    "phone": "02-23142627"
+  },
+  {
+    "id": 308,
+    "name_ch": "昌亞旅館",
+    "name_en": "HOTEL PRIMA CASA",
+    "phone": "02-25863161"
+  },
+  {
+    "id": 397,
+    "name_ch": "臺北車站智選假日酒店",
+    "name_en": "Holiday Inn Express Taipei Train Station",
+    "phone": "02-25505799"
+  },
+  {
+    "id": 471,
+    "name_ch": "星美飯店",
+    "name_en": "Beauty Hotels Taipei-Starbeauty Resort",
+    "phone": "02-28828080"
+  },
+  {
+    "id": 26,
+    "name_ch": "藝築文旅昆明館",
+    "name_en": "ARTINN KUNMING",
+    "phone": "02-23610330"
+  },
+  {
+    "id": 225,
+    "name_ch": "靜好文旅by墾趣",
+    "name_en": "Chill Roof Hotel",
+    "phone": "02-25718875"
+  },
+  {
+    "id": 402,
+    "name_ch": "沐蘭精品旅館",
+    "name_en": "Mulan Villa SPA Motel Taipei",
+    "phone": "02-85023397"
+  },
+  {
+    "id": 597,
+    "name_ch": "銀河旅館",
+    "name_en": "GALAXY HOTEL",
+    "phone": "02-23116606"
+  },
+  {
+    "id": 591,
+    "name_ch": "台北凱撒大飯店",
+    "name_en": "Caesar Park Taipei",
+    "phone": "02-23115151"
+  },
+  {
+    "id": 250,
+    "name_ch": "方舟旅店 長安復興",
+    "name_en": "ARK Hotel",
+    "phone": "02-27727750"
+  },
+  {
+    "id": 453,
+    "name_ch": "水美溫泉會館",
+    "name_en": "Sweetme Hotspring Resort",
+    "phone": "02-28983838"
+  },
+  {
+    "id": 390,
+    "name_ch": "新驛旅店台北車站三館",
+    "name_en": "City Inn Hotel III",
+    "phone": "02-77327777"
+  },
+  {
+    "id": 405,
+    "name_ch": "璽愛旅店",
+    "name_en": "SAY LOVE HOTEL",
+    "phone": "02-23880808"
+  },
+  {
+    "id": 603,
+    "name_ch": "景美大旅社",
+    "name_en": "Jing Mei Hotel",
+    "phone": "02-29313788"
+  },
+  {
+    "id": 262,
+    "name_ch": "二十輪旅店大安店",
+    "name_en": "SWIIO HOTEL DAAN",
+    "phone": "02-27032220"
+  },
+  {
+    "id": 415,
+    "name_ch": "宏都金殿大飯店",
+    "name_en": "HOTEL HD PALACE",
+    "phone": "02-27556599"
+  },
+  {
+    "id": 20,
+    "name_ch": "頭等艙飯店西門館",
+    "name_en": "AIRLINE INN XIMEN",
+    "phone": "02-23114567"
+  },
+  {
+    "id": 448,
+    "name_ch": "旅居文旅中山館",
+    "name_en": "HUB HOTEL Zhongshan",
+    "phone": "02-25117111"
+  },
+  {
+    "id": 155,
+    "name_ch": "天成文旅 華山町",
+    "name_en": "Hua Shan Din By Cosmos Creation",
+    "phone": "02-23515188"
+  },
+  {
+    "id": 329,
+    "name_ch": "尚印旅店-二?",
+    "name_en": "STAY INN TAIPEI",
+    "phone": "02-25682810"
+  },
+  {
+    "id": 255,
+    "name_ch": "洛碁大飯店南京館",
+    "name_en": "Green World Grand Nanjing",
+    "phone": "02-25098882"
+  },
+  {
+    "id": 556,
+    "name_ch": "豪爵旅館",
+    "name_en": "ARISTOCRAT HOTEL",
+    "phone": "02-25942977"
+  },
+  {
+    "id": 253,
+    "name_ch": "能量旅店",
+    "name_en": "Energy Inn",
+    "phone": "02-23121211"
+  },
+  {
+    "id": 164,
+    "name_ch": "謙匯普樂室行旅",
+    "name_en": "CH PLACEX HOTEL",
+    "phone": "02-87864188"
+  },
+  {
+    "id": 221,
+    "name_ch": "城市商旅昆明館（HOTEL PAPA WHALE）",
+    "name_en": "HOTEL PAPA WHALE",
+    "phone": "02-23311177"
+  },
+  {
+    "id": 125,
+    "name_ch": "門草行旅",
+    "name_en": "The Door Inn",
+    "phone": "02-25577045"
+  },
+  {
+    "id": 116,
+    "name_ch": "瀚寓酒店",
+    "name_en": "HANNS HOUSE",
+    "phone": "02-87583777"
+  },
+  {
+    "id": 473,
+    "name_ch": "新月商旅",
+    "name_en": "MOON HOTEL",
+    "phone": "02-25213301"
+  },
+  {
+    "id": 151,
+    "name_ch": "五月家青旅 北車館",
+    "name_en": "May Rooms‧Taipei Main Station",
+    "phone": "02-23822929"
+  },
+  {
+    "id": 273,
+    "name_ch": "三二行館",
+    "name_en": "Villa 32",
+    "phone": "02-66117888"
+  },
+  {
+    "id": 29,
+    "name_ch": "美好境界旅店",
+    "name_en": "Wanderwall",
+    "phone": "02-23617608"
+  },
+  {
+    "id": 55,
+    "name_ch": "葛瑞絲商旅敦北館",
+    "name_en": "Grace Hotel Dunbei",
+    "phone": "02-27886682"
+  },
+  {
+    "id": 156,
+    "name_ch": "台北士林萬麗酒店",
+    "name_en": "Renaissance Taipei Shihlin Hotel",
+    "phone": "02-88612389"
+  },
+  {
+    "id": 51,
+    "name_ch": "台北棧",
+    "name_en": "Taipei Inn",
+    "phone": "02-23313381"
+  },
+  {
+    "id": 176,
+    "name_ch": "南陽街壹號旅店",
+    "name_en": "NYS LOFT HOTEL",
+    "phone": "02-23888377"
+  },
+  {
+    "id": 286,
+    "name_ch": "豪景大酒店新館",
+    "name_en": "Riverview Suites Taipei",
+    "phone": "02-23113130"
+  },
+  {
+    "id": 395,
+    "name_ch": "愛活商旅",
+    "name_en": "Lavita Hotel",
+    "phone": "02-23615205"
+  },
+  {
+    "id": 144,
+    "name_ch": "皇家玫瑰旅館新生館",
+    "name_en": "Royal Rose Hotel x?nsh?ng",
+    "phone": "02-27522077"
+  },
+  {
+    "id": 44,
+    "name_ch": "成都壹壹壹商旅",
+    "name_en": "Chengdu 111 Business Hotel",
+    "phone": "02-23751022"
+  },
+  {
+    "id": 240,
+    "name_ch": "清翼居旅店采風館",
+    "name_en": "Morwing Hotel Culture Vogue",
+    "phone": "02-23123661"
+  },
+  {
+    "id": 211,
+    "name_ch": "台灣青旅",
+    "name_en": "Taiwan Youth hostel",
+    "phone": "02-23613000"
+  },
+  {
+    "id": 463,
+    "name_ch": "長榮桂冠酒店 (台北)",
+    "name_en": "Evergreen Laurel Hotel (Taipei)",
+    "phone": "02-25019988"
+  },
+  {
+    "id": 582,
+    "name_ch": "水都溫泉會館",
+    "name_en": "Spa spring Resort",
+    "phone": "02-28979060"
+  },
+  {
+    "id": 229,
+    "name_ch": "旅樂序精品旅館三館",
+    "name_en": "HOTEL RELAX3",
+    "phone": "02-23758333"
+  },
+  {
+    "id": 475,
+    "name_ch": "葫蘆商旅",
+    "name_en": "H Hotel",
+    "phone": "02-28119395"
+  },
+  {
+    "id": 280,
+    "name_ch": "?美精旅",
+    "name_en": "Hotel B7",
+    "phone": "02-23832088"
+  },
+  {
+    "id": 420,
+    "name_ch": "山樂溫泉",
+    "name_en": "Shan Yao Hot Spring Hotel",
+    "phone": "02-28913388"
+  },
+  {
+    "id": 234,
+    "name_ch": "綺樂文旅 開封館",
+    "name_en": "LE ROOM HOTEL",
+    "phone": "02-23615889"
+  },
+  {
+    "id": 485,
+    "name_ch": "米窩飯店-中山",
+    "name_en": "Meworld Hotel-Zhongshan",
+    "phone": "02-25910183"
+  },
+  {
+    "id": 186,
+    "name_ch": "旅樂序精品旅館五館",
+    "name_en": "Hotel Relax 5",
+    "phone": "02-23756777"
+  },
+  {
+    "id": 533,
+    "name_ch": "多郎明哥旅館",
+    "name_en": "Dolamanco Hotel",
+    "phone": "02-27001200"
+  },
+  {
+    "id": 87,
+    "name_ch": "趣西門旅店",
+    "name_en": "Funny Ximen Hotel",
+    "phone": "02-23618266"
+  },
+  {
+    "id": 595,
+    "name_ch": "璞漣商務旅館臺北車站店",
+    "name_en": "HOTEL PURI TAIPEI STATION",
+    "phone": "02-25592662"
+  },
+  {
+    "id": 24,
+    "name_ch": "金通商旅",
+    "name_en": "non",
+    "phone": "02-25921919"
+  },
+  {
+    "id": 581,
+    "name_ch": "承攜行旅台北重慶館",
+    "name_en": "Guide Hotel Taipei Chongqing",
+    "phone": "02-25580551"
+  },
+  {
+    "id": 132,
+    "name_ch": "松河璞旅",
+    "name_en": "Waterfront Hotel",
+    "phone": "02-25281567"
+  },
+  {
+    "id": 327,
+    "name_ch": "路境行旅-府前館",
+    "name_en": "Finders Hotel Fu-Qian",
+    "phone": "02-23899595"
+  },
+  {
+    "id": 418,
+    "name_ch": "華弘怡亨酒店",
+    "name_en": "Hotel Eclat, Taipei",
+    "phone": "02-27848888"
+  },
+  {
+    "id": 563,
+    "name_ch": "兄弟大飯店",
+    "name_en": "Brother Hotel",
+    "phone": "02-27123456"
+  },
+  {
+    "id": 611,
+    "name_ch": "梅樓商務驛站",
+    "name_en": "Main Inn Taipei",
+    "phone": "02-25552587"
+  },
+  {
+    "id": 470,
+    "name_ch": "台北商旅（大安館）",
+    "name_en": "Les Suites Taipei (Da An)",
+    "phone": "02-77119933"
+  },
+  {
+    "id": 411,
+    "name_ch": "小王子甜蜜旅店",
+    "name_en": "Honey Prince Hotel",
+    "phone": "02-23820225"
+  },
+  {
+    "id": 242,
+    "name_ch": "麗之湯別館",
+    "name_en": "Gorgeous Hot Spring Resort",
+    "phone": "02-28910033"
+  },
+  {
+    "id": 400,
+    "name_ch": "士林町旅店",
+    "name_en": "SHILIN DING 24H HOTEL",
+    "phone": "02-28813133"
+  },
+  {
+    "id": 230,
+    "name_ch": "路徒行旅-中華館",
+    "name_en": "Roaders Hotel Zhonghua",
+    "phone": "02-23120589"
+  },
+  {
+    "id": 140,
+    "name_ch": "凱旋酒店",
+    "name_en": "Just Palace",
+    "phone": "02-87527888"
+  },
+  {
+    "id": 251,
+    "name_ch": "藝宿商旅",
+    "name_en": "YISU HOTEL",
+    "phone": "02-25506655"
+  },
+  {
+    "id": 617,
+    "name_ch": "幸福大旅社",
+    "name_en": "HAPPINESS HOTEL",
+    "phone": "02-23716808"
+  },
+  {
+    "id": 337,
+    "name_ch": "柯達大飯店台北松江",
+    "name_en": "Khotels Taipei Songjiang",
+    "phone": "02-25159999"
+  },
+  {
+    "id": 569,
+    "name_ch": "迪樂商旅",
+    "name_en": "THE DEALER HOTEL",
+    "phone": "02-25551130"
+  },
+  {
+    "id": 409,
+    "name_ch": "福容大飯店 台北一館",
+    "name_en": "Fullon Hotel Taipei,Central",
+    "phone": "02-27019266"
+  },
+  {
+    "id": 494,
+    "name_ch": "悠趣旅店",
+    "name_en": "URTRIP HOTEL",
+    "phone": "02-27752277"
+  },
+  {
+    "id": 158,
+    "name_ch": "福爾摩莎北驛旅館",
+    "name_en": "Formosa 101 Taipei Main Branch",
+    "phone": "02-23816089"
+  },
+  {
+    "id": 372,
+    "name_ch": "二十輪旅店",
+    "name_en": "SWIIO HOTEL",
+    "phone": "02-23810500"
+  },
+  {
+    "id": 7,
+    "name_ch": "鉑泊客2館",
+    "name_en": "PoshPacker Hotel2",
+    "phone": "02-23755555"
+  },
+  {
+    "id": 80,
+    "name_ch": "藝築文旅台北站前館",
+    "name_en": "Artinn",
+    "phone": "02-23820150"
+  },
+  {
+    "id": 119,
+    "name_ch": "華達大飯店",
+    "name_en": "Huada Hotel",
+    "phone": "02-23110212"
+  },
+  {
+    "id": 348,
+    "name_ch": "世方旅居文旅",
+    "name_en": "Hub Hotel - Taipei Songshan Airport",
+    "phone": "02-25025000"
+  },
+  {
+    "id": 575,
+    "name_ch": "漾館溫泉商旅",
+    "name_en": "Aqua Bella Hotel",
+    "phone": "02-28911118"
+  },
+  {
+    "id": 604,
+    "name_ch": "第一大飯店",
+    "name_en": "First Hotel",
+    "phone": "02-25418234"
+  },
+  {
+    "id": 437,
+    "name_ch": "萬事達旅店(中華店)",
+    "name_en": "Wonstar Hotel",
+    "phone": "02-23820889"
+  },
+  {
+    "id": 506,
+    "name_ch": "仙渡莊旅社",
+    "name_en": "XIAN DU ZUANG HOTEL",
+    "phone": "02-28913537"
+  },
+  {
+    "id": 267,
+    "name_ch": "城市商旅德立莊分館",
+    "name_en": "hotel midtown richardson",
+    "phone": "02-23757777"
+  },
+  {
+    "id": 257,
+    "name_ch": "沃客商旅-西門館",
+    "name_en": "Walker Hotel.Ximen",
+    "phone": "02-23812633"
+  },
+  {
+    "id": 441,
+    "name_ch": "太平洋商旅",
+    "name_en": "PACIFIC BUSINESS Hotel",
+    "phone": "02-87808000"
+  },
+  {
+    "id": 142,
+    "name_ch": "漫步1948",
+    "name_en": "Meander 1948",
+    "phone": "02-25588812"
+  },
+  {
+    "id": 182,
+    "name_ch": "謙商旅(谷墨商旅-師大館)",
+    "name_en": "Goodmore Hotel",
+    "phone": "02-23955535"
+  },
+  {
+    "id": 529,
+    "name_ch": "一等好旅店",
+    "name_en": "GOOD HOTEL",
+    "phone": "02-27609255"
+  },
+  {
+    "id": 425,
+    "name_ch": "維多麗亞酒店",
+    "name_en": "GRAND VICTORIA HOTEL",
+    "phone": "02-85020007"
+  },
+  {
+    "id": 313,
+    "name_ch": "復新文旅",
+    "name_en": "Forever Inn",
+    "phone": "02-77337959"
+  },
+  {
+    "id": 114,
+    "name_ch": "配普特行旅",
+    "name_en": "plain stay hostel",
+    "phone": "02-25583669"
+  },
+  {
+    "id": 528,
+    "name_ch": "囍閱文創旅店",
+    "name_en": "Hotel attic",
+    "phone": "02-23886235"
+  },
+  {
+    "id": 296,
+    "name_ch": "皇家玫瑰旅館西門館",
+    "name_en": "Royal Rose Hotel Ximen",
+    "phone": "02-23819333"
+  },
+  {
+    "id": 551,
+    "name_ch": "洛碁大飯店花華分館",
+    "name_en": "Green World Flora Annex",
+    "phone": "02-23123811"
+  },
+  {
+    "id": 18,
+    "name_ch": "大光瀛商旅",
+    "name_en": "Twin Star Inn",
+    "phone": "02-23705590"
+  },
+  {
+    "id": 92,
+    "name_ch": "瑞絲逸旅店",
+    "name_en": "The rooms Inn",
+    "phone": "02-25641372"
+  },
+  {
+    "id": 579,
+    "name_ch": "紅菱閣賓館",
+    "name_en": "HUNGLINGKE HOTEL",
+    "phone": "02-23619696"
+  },
+  {
+    "id": 322,
+    "name_ch": "明星大飯店",
+    "name_en": "Mingxing Hotel",
+    "phone": "02-23755227"
+  },
+  {
+    "id": 224,
+    "name_ch": "台北北門窩泊旅",
+    "name_en": "Beimen Wow Poshtel",
+    "phone": "02-25525068"
+  },
+  {
+    "id": 281,
+    "name_ch": "小公館人文旅舍",
+    "name_en": "NK Hostel",
+    "phone": "02-27690200"
+  },
+  {
+    "id": 396,
+    "name_ch": "安庭台北商務旅館",
+    "name_en": "My Hotel",
+    "phone": "02-27780920"
+  },
+  {
+    "id": 109,
+    "name_ch": "日好青旅",
+    "name_en": "GOOD DAY HOSTEL",
+    "phone": "02-25558667"
+  },
+  {
+    "id": 319,
+    "name_ch": "丰居旅店雙連館",
+    "name_en": "VIA LOFT HOTEL",
+    "phone": "02-23112555"
+  },
+  {
+    "id": 17,
+    "name_ch": "享住青旅",
+    "name_en": "Just Live Inn",
+    "phone": "0970-939898"
+  },
+  {
+    "id": 86,
+    "name_ch": "聖雄商旅",
+    "name_en": "Hermit dorm",
+    "phone": "02-27600920"
+  },
+  {
+    "id": 537,
+    "name_ch": "台北馥敦飯店復南館",
+    "name_en": "Taipei Fullerton Hotel - south",
+    "phone": "02-27031234"
+  },
+  {
+    "id": 258,
+    "name_ch": "壹零壹艾美琪旅店",
+    "name_en": "101AMICI",
+    "phone": "02-27728101"
+  },
+  {
+    "id": 72,
+    "name_ch": "城市商旅德立莊二館",
+    "name_en": "Hotel Midtown Richardson Ⅱ",
+    "phone": "02-23703258"
+  },
+  {
+    "id": 241,
+    "name_ch": "禾順行旅",
+    "name_en": "Wholesome Hotel",
+    "phone": "02-23081000"
+  },
+  {
+    "id": 145,
+    "name_ch": "九昱晴美",
+    "name_en": "Jolley Hotel",
+    "phone": "02-66080807"
+  },
+  {
+    "id": 102,
+    "name_ch": "百樂匯大飯店",
+    "name_en": "BROAD WAY HOTEL",
+    "phone": "02-28928288"
+  },
+  {
+    "id": 371,
+    "name_ch": "新秀閣大飯店",
+    "name_en": "SINCERE HOTEL",
+    "phone": "02-28912166"
+  },
+  {
+    "id": 226,
+    "name_ch": "背包棧旅店-台北長春店",
+    "name_en": "Backpackers-Hostels Taipei Changchan",
+    "phone": "02-25180188"
+  },
+  {
+    "id": 157,
+    "name_ch": "果芒驛站旅店",
+    "name_en": "GOMAN STATION HOSTEL",
+    "phone": "02-23706808"
+  },
+  {
+    "id": 521,
+    "name_ch": "君帥旅館",
+    "name_en": "JIN SHINE HOTEL",
+    "phone": "02-23718812"
+  },
+  {
+    "id": 352,
+    "name_ch": "長弘時尚旅店",
+    "name_en": "Changhong Fashion Hotel",
+    "phone": "02-25420101"
+  },
+  {
+    "id": 32,
+    "name_ch": "日光樂居",
+    "name_en": "funstayinn",
+    "phone": "02-23889978"
+  },
+  {
+    "id": 452,
+    "name_ch": "鴨川旅館",
+    "name_en": "GAWA HOTEL",
+    "phone": "02-25603965"
+  },
+  {
+    "id": 284,
+    "name_ch": "品格子旅店西門館",
+    "name_en": "Inn Cube (Ximen)",
+    "phone": "02-23618008"
+  },
+  {
+    "id": 481,
+    "name_ch": "旅居文旅-松山驛站",
+    "name_en": "Hub Hotel Songshan Inn",
+    "phone": "02-27635889"
+  },
+  {
+    "id": 201,
+    "name_ch": "錦棧商旅",
+    "name_en": "GOLDINN",
+    "phone": "02-77012121"
+  },
+  {
+    "id": 436,
+    "name_ch": "皇家季節酒店1館",
+    "name_en": "SEASONS HOTEL",
+    "phone": "02-25554288"
+  },
+  {
+    "id": 306,
+    "name_ch": "大地清旅",
+    "name_en": "HORIZON INN",
+    "phone": "02-27110102"
+  },
+  {
+    "id": 310,
+    "name_ch": "儷夏旅館-西寧館",
+    "name_en": "Lixia Hotel Xining Guan",
+    "phone": "02-23616999"
+  },
+  {
+    "id": 509,
+    "name_ch": "緒遠旅館",
+    "name_en": "Shuyuan Hotel",
+    "phone": "02-25682005"
+  },
+  {
+    "id": 304,
+    "name_ch": "安庭澔思青年旅舍",
+    "name_en": "Easymind Guest House",
+    "phone": "02-25526176"
+  },
+  {
+    "id": 78,
+    "name_ch": "漢普頓酒店",
+    "name_en": "HAMP COURT PALACE",
+    "phone": "02-25069696"
+  },
+  {
+    "id": 554,
+    "name_ch": "苓旅站前",
+    "name_en": "Lininn TMS",
+    "phone": "02-23814755"
+  },
+  {
+    "id": 232,
+    "name_ch": "楓?微笑會館",
+    "name_en": "Maple&#39;s Smile",
+    "phone": "02-28622145"
+  },
+  {
+    "id": 210,
+    "name_ch": "仲信大湖商旅",
+    "name_en": "The Koos Hotel Dahu",
+    "phone": "02-27932122"
+  },
+  {
+    "id": 56,
+    "name_ch": "米窩飯店-松山",
+    "name_en": "Meworld Hotel-Songsha",
+    "phone": "02-27565659"
+  },
+  {
+    "id": 434,
+    "name_ch": "丹迪旅店-天母店",
+    "name_en": "Dandy Hotel - Tianmu Branch",
+    "phone": "02-28732222"
+  },
+  {
+    "id": 543,
+    "name_ch": "鳳凰閣旅社",
+    "name_en": "Phoenix-hotspring.taiwan",
+    "phone": "02-28912827"
+  },
+  {
+    "id": 469,
+    "name_ch": "柯達大飯店台北二店",
+    "name_en": "K Hotels, Taipei 2",
+    "phone": "02-25255555"
+  },
+  {
+    "id": 330,
+    "name_ch": "華泰瑞舍",
+    "name_en": "GLORIA RESIDENCE",
+    "phone": "02-25310699"
+  },
+  {
+    "id": 594,
+    "name_ch": "國王大飯店",
+    "name_en": "Emperor Hotel",
+    "phone": "02-25811111"
+  },
+  {
+    "id": 539,
+    "name_ch": "旅居文旅西門驛站昆明館",
+    "name_en": "Hub Hotel Ximen Inn Kunming Branch",
+    "phone": "02-23818131"
+  },
+  {
+    "id": 298,
+    "name_ch": "有誠商旅",
+    "name_en": "Yusense Hotel",
+    "phone": "02-88615599"
+  },
+  {
+    "id": 466,
+    "name_ch": "新仕商務旅店　　",
+    "name_en": "SHIN-SHIH HOTEL　　",
+    "phone": "02-25627466"
+  },
+  {
+    "id": 433,
+    "name_ch": "馥麗精品旅館",
+    "name_en": "ELEGANCE HOTEL",
+    "phone": "02-26586167"
+  },
+  {
+    "id": 479,
+    "name_ch": "美上美旅館",
+    "name_en": "MEI SHANG MEI HOTEL",
+    "phone": "02-23088105"
+  },
+  {
+    "id": 527,
+    "name_ch": "富順大飯店",
+    "name_en": "FORTUNE HOTEL",
+    "phone": "02-25551016"
+  },
+  {
+    "id": 423,
+    "name_ch": "苓旅旅館中山館",
+    "name_en": "LININN ZS",
+    "phone": "02-25084588"
+  },
+  {
+    "id": 478,
+    "name_ch": "京都商務旅館",
+    "name_en": "Taipei Kyoto Hotel",
+    "phone": "02-25673366"
+  },
+  {
+    "id": 99,
+    "name_ch": "白色空間設計旅店",
+    "name_en": "White Space Design Hotel",
+    "phone": "02-23822200"
+  },
+  {
+    "id": 208,
+    "name_ch": "皇后旅店二館",
+    "name_en": "Queen Hotel II",
+    "phone": "02-25555877"
+  },
+  {
+    "id": 10,
+    "name_ch": "古奈堡精品旅館",
+    "name_en": "Good9stay Hotel",
+    "phone": "02-23816808"
+  },
+  {
+    "id": 27,
+    "name_ch": "豐宿創新壹旅",
+    "name_en": "GHotel",
+    "phone": "02-77557937"
+  },
+  {
+    "id": 312,
+    "name_ch": "洛碁大飯店中華館",
+    "name_en": "Green World Zhonghua",
+    "phone": "02-23705158"
+  },
+  {
+    "id": 510,
+    "name_ch": "晶華酒店",
+    "name_en": "Regent Taipei",
+    "phone": "02-25238000"
+  },
+  {
+    "id": 141,
+    "name_ch": "台北國泰萬怡酒店",
+    "name_en": "Courtyard by Marriott Taipei Downtown",
+    "phone": "02-77503377"
+  },
+  {
+    "id": 75,
+    "name_ch": "時尚居商旅",
+    "name_en": "Fashion Residence Business Travel Limited",
+    "phone": "02-25090102"
+  },
+  {
+    "id": 618,
+    "name_ch": "新驛旅店",
+    "name_en": "CityInn Hotel Branch 1",
+    "phone": "02-23148008"
+  },
+  {
+    "id": 136,
+    "name_ch": "美侖商旅",
+    "name_en": "Parkview Taipei",
+    "phone": "02-25313535"
+  },
+  {
+    "id": 586,
+    "name_ch": "長虹大飯店",
+    "name_en": "RAINBOW HOTEL",
+    "phone": "02-23119193"
+  },
+  {
+    "id": 333,
+    "name_ch": "大師會館國際酒店",
+    "name_en": "Master Inn",
+    "phone": "02-25597722"
+  },
+  {
+    "id": 600,
+    "name_ch": "內江賓?",
+    "name_en": "Nei Jiang Hotel",
+    "phone": "02-23812147"
+  },
+  {
+    "id": 193,
+    "name_ch": "町記憶旅店2館",
+    "name_en": "CHO HOTEL 2",
+    "phone": "02-23709830"
+  },
+  {
+    "id": 104,
+    "name_ch": "旅家雅舍",
+    "name_en": "THe Residence",
+    "phone": "0926-657353"
+  },
+  {
+    "id": 223,
+    "name_ch": "斯格加旅店",
+    "name_en": "4 Plus Hostel",
+    "phone": "02-25629117"
+  },
+  {
+    "id": 213,
+    "name_ch": "涪美飯店",
+    "name_en": "Hotel B7 Journey",
+    "phone": "02-23810086"
+  },
+  {
+    "id": 269,
+    "name_ch": "清翼居旅店童話館",
+    "name_en": "Morwing Hotel Fairytale",
+    "phone": "02-23117168"
+  },
+  {
+    "id": 427,
+    "name_ch": "溫拿旅館",
+    "name_en": "WARM LIFE HOTEL",
+    "phone": "02-28213191"
+  },
+  {
+    "id": 559,
+    "name_ch": "賓王大飯店",
+    "name_en": "KING PLAZE HOTEL",
+    "phone": "02-25555182"
+  },
+  {
+    "id": 413,
+    "name_ch": "采舍精品旅館",
+    "name_en": "Caishe Hotel",
+    "phone": "02-25963969"
+  },
+  {
+    "id": 261,
+    "name_ch": "福爾摩莎壹零壹旅館",
+    "name_en": "Formosa101 Hostel",
+    "phone": "02-23771579"
+  },
+  {
+    "id": 135,
+    "name_ch": "雅璞文旅",
+    "name_en": "Apause INN",
+    "phone": "02-23709966"
+  },
+  {
+    "id": 165,
+    "name_ch": "台北五號商旅",
+    "name_en": "chez Taipei No5",
+    "phone": "02-23883067"
+  },
+  {
+    "id": 403,
+    "name_ch": "正二旅館",
+    "name_en": "The Blue by Just Inn",
+    "phone": "02-23708008"
+  },
+  {
+    "id": 442,
+    "name_ch": "富園國際商務飯店",
+    "name_en": "Rich Garden Hotel",
+    "phone": "02-23887890"
+  },
+  {
+    "id": 401,
+    "name_ch": "台北馥華商旅",
+    "name_en": "FORWARD HOTEL TAIPEI",
+    "phone": "02-25118896"
+  },
+  {
+    "id": 580,
+    "name_ch": "紫園旅社",
+    "name_en": "PURPLE GARDEN HOTEL",
+    "phone": "02-25557178"
+  },
+  {
+    "id": 291,
+    "name_ch": "松哖酒店",
+    "name_en": "Sonnien Hotel",
+    "phone": "02-27070101"
+  },
+  {
+    "id": 386,
+    "name_ch": "台北寒舍艾美酒店",
+    "name_en": "Le Meridien Taipei",
+    "phone": "02-66228000"
+  },
+  {
+    "id": 614,
+    "name_ch": "台北碧瑤飯店",
+    "name_en": "HOTEL B",
+    "phone": "02-27813121"
+  },
+  {
+    "id": 353,
+    "name_ch": "俞美飯店",
+    "name_en": "Hotel B6",
+    "phone": "02-23883008"
+  },
+  {
+    "id": 41,
+    "name_ch": "金弘旅社",
+    "name_en": "JIN HORNG HOTEL",
+    "phone": "02-25554038"
+  },
+  {
+    "id": 498,
+    "name_ch": "香榭峇里賓館",
+    "name_en": "SHIANG JI SHIEH HOTEL",
+    "phone": "02-27114159"
+  },
+  {
+    "id": 364,
+    "name_ch": "台北世聯商旅",
+    "name_en": "Linkword Hotel Taipei",
+    "phone": "02-25626161"
+  },
+  {
+    "id": 252,
+    "name_ch": "天使青旅",
+    "name_en": "Angels&#39; Hostel . Taipei Ximen",
+    "phone": "02-23131319"
+  },
+  {
+    "id": 381,
+    "name_ch": "城市商旅南東館",
+    "name_en": "CITY SUITES Taipei Nandong",
+    "phone": "02-27425888"
+  },
+  {
+    "id": 619,
+    "name_ch": "圓山大飯店",
+    "name_en": "The Grand Hotel",
+    "phone": "02-28868888"
+  },
+  {
+    "id": 414,
+    "name_ch": "富逸旅趣-北車開封館",
+    "name_en": "Rich&Free Hotel-Taipei Main Station(Kaifeng)",
+    "phone": "02-23881788"
+  },
+  {
+    "id": 317,
+    "name_ch": "旅樂序精品旅館",
+    "name_en": "Hotel Relax",
+    "phone": "02-23832727"
+  },
+  {
+    "id": 605,
+    "name_ch": "南港安樂旅社",
+    "name_en": "MAY ROOMS TAIPEI",
+    "phone": "02-26511797"
+  },
+  {
+    "id": 266,
+    "name_ch": "町記憶旅店",
+    "name_en": "Cho Hotel",
+    "phone": "02-23709830"
+  },
+  {
+    "id": 292,
+    "name_ch": "北投老爺酒店",
+    "name_en": "Hotel Royal Beitou",
+    "phone": "02-28969777"
+  },
+  {
+    "id": 497,
+    "name_ch": "雅莊旅館",
+    "name_en": "ATTIC MOTEL",
+    "phone": "02-25075999"
+  },
+  {
+    "id": 62,
+    "name_ch": "雀客快捷台北永康",
+    "name_en": "CHECK inn Express Taipei Yongkang",
+    "phone": "02-23212721"
+  },
+  {
+    "id": 38,
+    "name_ch": "福華國際文教會館",
+    "name_en": "Howard Civil Service International House",
+    "phone": "02-77122323"
+  },
+  {
+    "id": 96,
+    "name_ch": "玉璽精品飯店",
+    "name_en": "Royal Jade Boutique Hotel",
+    "phone": "02-28766579"
+  },
+  {
+    "id": 37,
+    "name_ch": "台北漢來大飯店",
+    "name_en": "GRAND HILAI TAIPEI",
+    "phone": "02-27886868"
+  },
+  {
+    "id": 349,
+    "name_ch": "東棧商務旅店",
+    "name_en": "VENDOME EAST INN",
+    "phone": "02-27117721"
+  },
+  {
+    "id": 282,
+    "name_ch": "台北中山意舍酒店",
+    "name_en": "amba Taipei Zhongshan",
+    "phone": "02-25652828"
+  },
+  {
+    "id": 175,
+    "name_ch": "漫映旅舍",
+    "name_en": "Slow Town Hotel-Reel",
+    "phone": "02-25222111"
+  },
+  {
+    "id": 410,
+    "name_ch": "柔美商旅",
+    "name_en": "Roumei Hotel",
+    "phone": "02-25031133"
+  },
+  {
+    "id": 345,
+    "name_ch": "台糖台北會館",
+    "name_en": "Taisugar Hotel Taipei",
+    "phone": "02-23885522"
+  },
+  {
+    "id": 148,
+    "name_ch": "沃客汽車旅館",
+    "name_en": "Walker Motel",
+    "phone": "02-28226666"
+  },
+  {
+    "id": 36,
+    "name_ch": "柯達大飯店台北南京",
+    "name_en": "K Hotels Nanjing",
+    "phone": "02-27196666"
+  },
+  {
+    "id": 58,
+    "name_ch": "苓旅旅館萬年館",
+    "name_en": "LININN",
+    "phone": "02-23814188"
+  },
+  {
+    "id": 101,
+    "name_ch": "台北時代寓所",
+    "name_en": "Hotel Resonance Taipei",
+    "phone": "02-77521888"
+  },
+  {
+    "id": 374,
+    "name_ch": "柯達大飯店敦南店",
+    "name_en": "KHOTEL TAIPEI DUNNAN",
+    "phone": "02-27323333"
+  },
+  {
+    "id": 459,
+    "name_ch": "薇閣精品旅館",
+    "name_en": "Wego Motel Taipei",
+    "phone": "02-25318000"
+  },
+  {
+    "id": 525,
+    "name_ch": "欣欣時尚旅店松山站",
+    "name_en": "Shinshin Hotel Songshan",
+    "phone": "02-27688832"
+  },
+  {
+    "id": 568,
+    "name_ch": "立建賓館",
+    "name_en": "HOTEL LEE-CHAN",
+    "phone": "02-27691135"
+  },
+  {
+    "id": 227,
+    "name_ch": "洛碁大飯店忠孝館",
+    "name_en": "Green World ZhongXiao",
+    "phone": "02-27116869"
+  },
+  {
+    "id": 42,
+    "name_ch": "西門雲町旅店",
+    "name_en": "Sky Gate Hotel",
+    "phone": "02-23112555"
+  },
+  {
+    "id": 83,
+    "name_ch": "路徒PLUS行旅-站前館",
+    "name_en": "ROADERS PLUS HOTEL-TAIPEI STATION",
+    "phone": "02-23886366"
+  },
+  {
+    "id": 341,
+    "name_ch": "富裕自由商旅",
+    "name_en": "R & F HOTEL",
+    "phone": "02-27413147"
+  },
+  {
+    "id": 217,
+    "name_ch": "大安公園旅店",
+    "name_en": "DAAN PARK HOTEL",
+    "phone": "02-23965222"
+  },
+  {
+    "id": 279,
+    "name_ch": "綺樂文旅 康定館",
+    "name_en": "LE ROOM HOTEL",
+    "phone": "02-23615868"
+  },
+  {
+    "id": 566,
+    "name_ch": "華麗大飯店",
+    "name_en": "FERRARY HOTEL",
+    "phone": "02-23818111"
+  },
+  {
+    "id": 163,
+    "name_ch": "木文陶喜時尚旅館",
+    "name_en": "M.Taipei Hotel",
+    "phone": "02-27494698"
+  },
+  {
+    "id": 486,
+    "name_ch": "燦路都飯店",
+    "name_en": "Hotel Sunroute Taipei",
+    "phone": "02-25973610"
+  },
+  {
+    "id": 91,
+    "name_ch": "旅城驛鎮",
+    "name_en": "Journey town inn",
+    "phone": "02-25081848"
+  },
+  {
+    "id": 516,
+    "name_ch": "首都唯客樂飯店",
+    "name_en": "Waikoloa Hotel Taipei",
+    "phone": "02-25070168"
+  },
+  {
+    "id": 615,
+    "name_ch": "古山園旅社",
+    "name_en": "KUSHANYUAN HOTEL",
+    "phone": "02-23067408"
+  },
+  {
+    "id": 69,
+    "name_ch": "星西門行旅",
+    "name_en": "STAR XIMEN",
+    "phone": "02-23313188"
+  },
+  {
+    "id": 507,
+    "name_ch": "大地酒店",
+    "name_en": "THE GAIA HOTEL",
+    "phone": "02-55518888"
+  },
+  {
+    "id": 209,
+    "name_ch": "朗司旅館",
+    "name_en": "chez nous hotel",
+    "phone": "02-27018110"
+  },
+  {
+    "id": 50,
+    "name_ch": "天母之星商務會館",
+    "name_en": "Tianmu Star Urban Living",
+    "phone": "02-28231896"
+  },
+  {
+    "id": 302,
+    "name_ch": "信星旅館",
+    "name_en": "star hostel",
+    "phone": "02-25562015"
+  },
+  {
+    "id": 205,
+    "name_ch": "台北北投雅樂軒酒店",
+    "name_en": "Aloft Taipei Beitou",
+    "phone": "02-77011788"
+  },
+  {
+    "id": 338,
+    "name_ch": "西悠巢旅台北館",
+    "name_en": "C U Hotel Taipei",
+    "phone": "02-25585500"
+  },
+  {
+    "id": 392,
+    "name_ch": "台北花園大酒店",
+    "name_en": "Taipei Garden Hotel",
+    "phone": "02-23143300"
+  },
+  {
+    "id": 237,
+    "name_ch": "寧夏2號旅店",
+    "name_en": "NING XIA No.2 INN",
+    "phone": "02-25507619"
+  },
+  {
+    "id": 321,
+    "name_ch": "酩月大飯店",
+    "name_en": "Ming Le Hotel",
+    "phone": "02-23755218"
+  },
+  {
+    "id": 112,
+    "name_ch": "和旅瓏旅館西門館",
+    "name_en": "HATAGO",
+    "phone": "02-23616569"
+  },
+  {
+    "id": 546,
+    "name_ch": "老爺大酒店",
+    "name_en": "Hotel Royal-Nikko Taipei",
+    "phone": "02-25423266"
+  },
+  {
+    "id": 377,
+    "name_ch": "洛碁大飯店林森館",
+    "name_en": "Green World Linsen",
+    "phone": "02-25955225"
+  },
+  {
+    "id": 535,
+    "name_ch": "欣欣時尚旅店",
+    "name_en": "SHIHHSIN HOTEL",
+    "phone": "02-23112898"
+  },
+  {
+    "id": 429,
+    "name_ch": "茹曦酒店",
+    "name_en": "ILLUME TAIPEI",
+    "phone": "02-27198399"
+  },
+  {
+    "id": 457,
+    "name_ch": "華大HOTEL",
+    "name_en": "Hwa Da Hotel",
+    "phone": "02-27635313"
+  },
+  {
+    "id": 297,
+    "name_ch": "首都大飯店松山館",
+    "name_en": "Capital Hotel-SongShan branch",
+    "phone": "02-77375577"
+  },
+  {
+    "id": 184,
+    "name_ch": "凱達大飯店",
+    "name_en": "Caesar Metro Hotel",
+    "phone": "02-23066777"
+  },
+  {
+    "id": 565,
+    "name_ch": "帝華旅社",
+    "name_en": "TI HWA HOTEL",
+    "phone": "02-23118411"
+  },
+  {
+    "id": 100,
+    "name_ch": "路徒PLUS行旅-主題館",
+    "name_en": "ROADERS PLUS HOTEL-THEME",
+    "phone": "02-23311788"
+  },
+  {
+    "id": 360,
+    "name_ch": "大倉久和大飯店",
+    "name_en": "The Okura Prestige Taipei",
+    "phone": "02-25231111"
+  },
+  {
+    "id": 73,
+    "name_ch": "雅齊旅館",
+    "name_en": "Anjoy Inn",
+    "phone": "02-23709988"
+  },
+  {
+    "id": 354,
+    "name_ch": "尚印旅店",
+    "name_en": "StayInn Taipei",
+    "phone": "02-25682270"
+  },
+  {
+    "id": 12,
+    "name_ch": "捷絲旅臺大尊賢館",
+    "name_en": "JustSleep Taipei NTU",
+    "phone": "02-77355088"
+  },
+  {
+    "id": 121,
+    "name_ch": "日光拾玖",
+    "name_en": "sky 19 hotel",
+    "phone": "02-23889998"
+  },
+  {
+    "id": 585,
+    "name_ch": "東姿商務旅館",
+    "name_en": "EasternBeauty Hotel",
+    "phone": "02-25638866"
+  },
+  {
+    "id": 277,
+    "name_ch": "新驛旅店復興北路店",
+    "name_en": "CityInn Hotel Plus Fuxing N. Rd. Branch",
+    "phone": "02-25158777"
+  },
+  {
+    "id": 362,
+    "name_ch": "洛碁大飯店舞衣南京館",
+    "name_en": "Green World Mai-Nanjing",
+    "phone": "02-25035511"
+  },
+  {
+    "id": 153,
+    "name_ch": "宜家居商旅",
+    "name_en": "E-JIA",
+    "phone": "02-28910502"
+  },
+  {
+    "id": 274,
+    "name_ch": "東楓商旅",
+    "name_en": "Vendome East Maple inn",
+    "phone": "02-27211511"
+  },
+  {
+    "id": 220,
+    "name_ch": "碩美精品飯店",
+    "name_en": "HOTEL BSTAT",
+    "phone": "02-25621598"
+  },
+  {
+    "id": 300,
+    "name_ch": "千彩格精品旅店　",
+    "name_en": "Colors Infinity Inn　",
+    "phone": "02-25637555"
+  },
+  {
+    "id": 84,
+    "name_ch": "米窩飯店-西門",
+    "name_en": "Meworld Hotel - Ximen",
+    "phone": "02-23759951"
+  },
+  {
+    "id": 15,
+    "name_ch": "貓尾口袋（西門館）",
+    "name_en": "CAT TAIL POCKET INN (XIMEN)",
+    "phone": "02-25586002"
+  },
+  {
+    "id": 325,
+    "name_ch": "皇家玫瑰旅館中山館",
+    "name_en": "Royal Rose Hotel Zhongshan",
+    "phone": "02-25317333"
+  },
+  {
+    "id": 294,
+    "name_ch": "思泊客",
+    "name_en": "SPARKLE HOTEL",
+    "phone": "02-27230999"
+  },
+  {
+    "id": 11,
+    "name_ch": "臺北嘉佩樂酒店 Capella Taipei",
+    "name_en": "Capella Taipei",
+    "phone": "02-77096868"
+  },
+  {
+    "id": 578,
+    "name_ch": "東京國際飯店",
+    "name_en": "Tokyo International Hotel",
+    "phone": "02-25643733"
+  },
+  {
+    "id": 40,
+    "name_ch": "宏洲旅社",
+    "name_en": "HON CHOU HOTEL",
+    "phone": "02-23319841"
+  },
+  {
+    "id": 25,
+    "name_ch": "日初青旅",
+    "name_en": "Sundaily Hostel",
+    "phone": "02-23615222"
+  },
+  {
+    "id": 517,
+    "name_ch": "優美飯店",
+    "name_en": "YOMI hotel",
+    "phone": "02-25255678"
+  },
+  {
+    "id": 504,
+    "name_ch": "明日大飯店",
+    "name_en": "Tomorrow Hotel",
+    "phone": "02-23755500"
+  },
+  {
+    "id": 246,
+    "name_ch": "怡品商旅",
+    "name_en": "Eastin Taipei Hotel",
+    "phone": "02-27766136"
+  },
+  {
+    "id": 150,
+    "name_ch": "義華酒店",
+    "name_en": "YIHUA Hotel",
+    "phone": "02-85029988"
+  },
+  {
+    "id": 394,
+    "name_ch": "台北君品大酒店",
+    "name_en": "Palais De Chine Hotel Taipei",
+    "phone": "02-21819999"
+  },
+  {
+    "id": 122,
+    "name_ch": "甲山林湯旅JSL hotel",
+    "name_en": "JSL hotel",
+    "phone": "02-25012222"
+  },
+  {
+    "id": 204,
+    "name_ch": "柯達大飯店台北天津",
+    "name_en": "K HOTELS TAIPEI TIANJIN",
+    "phone": "02-25812222"
+  },
+  {
+    "id": 218,
+    "name_ch": "禾裕 北車",
+    "name_en": "Heyu House Hotel - Taipei Main Station",
+    "phone": "02-29643678"
+  },
+  {
+    "id": 77,
+    "name_ch": "承攜行旅台北八德館",
+    "name_en": "Guide Hotel Taipei Bade",
+    "phone": "02-27425575"
+  },
+  {
+    "id": 196,
+    "name_ch": "愛玩客旅店",
+    "name_en": "I Play Inn",
+    "phone": "02-23316008"
+  },
+  {
+    "id": 557,
+    "name_ch": "新驛旅店台北車站二館",
+    "name_en": "Cityinn Hotel Taipei Station Branch II",
+    "phone": "02-25555577"
+  },
+  {
+    "id": 131,
+    "name_ch": "晶城青年旅館",
+    "name_en": "Starbox Hostel",
+    "phone": "02-25507220"
+  },
+  {
+    "id": 123,
+    "name_ch": "丹居青旅",
+    "name_en": "dan hostel",
+    "phone": "0977-066154"
+  },
+  {
+    "id": 592,
+    "name_ch": "城美行旅",
+    "name_en": "CHAIR MAN HOTEL",
+    "phone": "02-23147305"
+  },
+  {
+    "id": 477,
+    "name_ch": "上華旅館",
+    "name_en": "Good Life Hotel",
+    "phone": "02-25911190"
+  },
+  {
+    "id": 489,
+    "name_ch": "雲富大飯店",
+    "name_en": "Hotel Cloud",
+    "phone": "02-25316767"
+  },
+  {
+    "id": 419,
+    "name_ch": "山水樂會館",
+    "name_en": "SHAN-SHUI-YUE RESORT",
+    "phone": "02-28922665"
+  },
+  {
+    "id": 523,
+    "name_ch": "一加一旅館",
+    "name_en": "one plus one hotel",
+    "phone": "02-23892886"
+  },
+  {
+    "id": 468,
+    "name_ch": "和怡商務旅館",
+    "name_en": "The we hotel",
+    "phone": "02-27890505"
+  },
+  {
+    "id": 152,
+    "name_ch": "陽明山美國渡假村",
+    "name_en": "american village resort",
+    "phone": "02-28623232"
+  },
+  {
+    "id": 608,
+    "name_ch": "美觀園旅社",
+    "name_en": "MEI KUAN YUAN HOTEL",
+    "phone": "02-23314123"
+  },
+  {
+    "id": 54,
+    "name_ch": "珂曼旅館",
+    "name_en": "COMMA Boutique Hotel",
+    "phone": "02-23886000"
+  },
+  {
+    "id": 202,
+    "name_ch": "東驛 E-HOUSE",
+    "name_en": "E-HOUSE HOTEL",
+    "phone": "02-23615161"
+  },
+  {
+    "id": 449,
+    "name_ch": "雅柏精緻旅館",
+    "name_en": "Alper Motel",
+    "phone": "02-27645858"
+  },
+  {
+    "id": 480,
+    "name_ch": "雲沐行旅",
+    "name_en": "Cloud Hotel Arena",
+    "phone": "02-27735177"
+  },
+  {
+    "id": 589,
+    "name_ch": "東皇大飯店",
+    "name_en": "EMPIRE HOTEL",
+    "phone": "02-28913027"
+  },
+  {
+    "id": 447,
+    "name_ch": "豪贊旅店",
+    "name_en": "HAOZHAN HOTEL",
+    "phone": "02-23702199"
+  },
+  {
+    "id": 465,
+    "name_ch": "大來商旅",
+    "name_en": "Delight Hotel",
+    "phone": "02-27160011"
+  },
+  {
+    "id": 462,
+    "name_ch": "洛碁三貝茲",
+    "name_en": "Green World Triplebeds",
+    "phone": "02-27630555"
+  },
+  {
+    "id": 103,
+    "name_ch": "晴悅旅店",
+    "name_en": "Ching Yueh Hotel",
+    "phone": "02-25992211"
+  },
+  {
+    "id": 342,
+    "name_ch": "福泰桔子商務旅館西門店",
+    "name_en": "Forte Orange Hotel-Ximen",
+    "phone": "02-23115556"
+  },
+  {
+    "id": 440,
+    "name_ch": "情覓汽車旅館",
+    "name_en": "LOVE STORY HOTEL",
+    "phone": "02-85020689"
+  },
+  {
+    "id": 283,
+    "name_ch": "互舍商旅台北館",
+    "name_en": "H? House, Taipei",
+    "phone": "02-25533919"
+  },
+  {
+    "id": 499,
+    "name_ch": "丹迪旅店-天津店",
+    "name_en": "Dandy Hotel Tianjin Branch",
+    "phone": "02-25415788"
+  },
+  {
+    "id": 404,
+    "name_ch": "薇閣精品旅館(大直)",
+    "name_en": "We-Go Motel",
+    "phone": "02-85026000"
+  },
+  {
+    "id": 446,
+    "name_ch": "貴族商務旅館",
+    "name_en": "NOBLE MOTEL",
+    "phone": "02-28323388"
+  },
+  {
+    "id": 311,
+    "name_ch": "台北漫步旅店",
+    "name_en": "Meander Taipei Hostel",
+    "phone": "02-23831334"
+  },
+  {
+    "id": 90,
+    "name_ch": "柯達大飯店台北林森",
+    "name_en": "K HOTELS LINSEN",
+    "phone": "02-25712222"
+  },
+  {
+    "id": 346,
+    "name_ch": "WESTGATE HOTEL 永安棧",
+    "name_en": "WESTGATE HOTEL",
+    "phone": "02-23313161"
+  },
+  {
+    "id": 188,
+    "name_ch": "美好行旅北車重慶館",
+    "name_en": "Wondertime",
+    "phone": "03-2873706"
+  },
+  {
+    "id": 552,
+    "name_ch": "承攜行旅台北台大館",
+    "name_en": "Guide Hotel Taipei NTU",
+    "phone": "02-23657367"
+  },
+  {
+    "id": 23,
+    "name_ch": "美好行旅",
+    "name_en": "美好行旅",
+    "phone": "02-23617608"
+  },
+  {
+    "id": 375,
+    "name_ch": "探索汽車旅館延平館",
+    "name_en": "Discovery Motel Yanpin",
+    "phone": "02-88112588"
+  },
+  {
+    "id": 47,
+    "name_ch": "陸號行旅西門館",
+    "name_en": "hotel6 Ximen",
+    "phone": "02-23144003"
+  },
+  {
+    "id": 426,
+    "name_ch": "金來商旅",
+    "name_en": "Royal Biz Taipei",
+    "phone": "02-23979399"
+  },
+  {
+    "id": 179,
+    "name_ch": "文舺行旅",
+    "name_en": "Monka Hotel",
+    "phone": "02-23064990"
+  },
+  {
+    "id": 57,
+    "name_ch": "陸號行旅中華館",
+    "name_en": "hotel6 Zhonghua",
+    "phone": "02-23112522"
+  },
+  {
+    "id": 97,
+    "name_ch": "雀客旅館台北站前",
+    "name_en": "CHECK inn Taipei Main Station Branch",
+    "phone": "02-23120522"
+  },
+  {
+    "id": 347,
+    "name_ch": "北投天玥泉溫泉會館",
+    "name_en": "BEITOU HOT SPRING RESORT",
+    "phone": "02-28988661"
+  },
+  {
+    "id": 278,
+    "name_ch": "北門臥客青年旅舍",
+    "name_en": "WE COME HOSTEL",
+    "phone": "02-25557177"
+  },
+  {
+    "id": 117,
+    "name_ch": "MVSA 慕舍酒店",
+    "name_en": "Hotel Mvsa",
+    "phone": "02-25006772"
+  },
+  {
+    "id": 384,
+    "name_ch": "台北馥華商旅南港館",
+    "name_en": "Forward Hotel Taipei-Nangang Branch",
+    "phone": "02-27852655"
+  },
+  {
+    "id": 200,
+    "name_ch": "東旅",
+    "name_en": "Hotel East",
+    "phone": "02-27663889"
+  },
+  {
+    "id": 307,
+    "name_ch": "台北文華東方酒店",
+    "name_en": "Mandarin Oriental Hotel, Taipei",
+    "phone": "02-27156888"
+  },
+  {
+    "id": 454,
+    "name_ch": "台北國際飯店",
+    "name_en": "Taipei International Hotel",
+    "phone": "02-66085999"
+  },
+  {
+    "id": 147,
+    "name_ch": "拉開門輕旅",
+    "name_en": "Le Passage Hostel",
+    "phone": "02-66044400"
+  },
+  {
+    "id": 616,
+    "name_ch": "皇家大飯店",
+    "name_en": "ROYAL HOTEL",
+    "phone": "02-23111668"
+  },
+  {
+    "id": 315,
+    "name_ch": "途中‧台北國際青年旅舍",
+    "name_en": "On My Way . Taipei Youth Hostel",
+    "phone": "02-28910230"
+  },
+  {
+    "id": 106,
+    "name_ch": "同一大飯店",
+    "name_en": "Unite hotel",
+    "phone": "02-25923977"
+  },
+  {
+    "id": 350,
+    "name_ch": "新麗旅店",
+    "name_en": "*",
+    "phone": "02-23817899"
+  },
+  {
+    "id": 363,
+    "name_ch": "薆悅酒店",
+    "name_en": "inhouse hotel",
+    "phone": "02-23753388"
+  },
+  {
+    "id": 500,
+    "name_ch": "歐華酒店",
+    "name_en": "The Riviera Hotel",
+    "phone": "02-25853258"
+  },
+  {
+    "id": 143,
+    "name_ch": "門埕青旅",
+    "name_en": "Old Door Hostel",
+    "phone": "02-25585676"
+  },
+  {
+    "id": 293,
+    "name_ch": "誠品行旅",
+    "name_en": "eslite hotel",
+    "phone": "02-66262888"
+  },
+  {
+    "id": 93,
+    "name_ch": "大欣大飯店",
+    "name_en": "DAHSHIN HOTEL",
+    "phone": "02-25652155"
+  },
+  {
+    "id": 235,
+    "name_ch": "趣旅館‧林森館",
+    "name_en": "Discovery Hotel.Linsen",
+    "phone": "02-25683242"
+  },
+  {
+    "id": 219,
+    "name_ch": "卡夫人背包客棧",
+    "name_en": "Cavemem Hostel",
+    "phone": "02-23881666"
+  },
+  {
+    "id": 270,
+    "name_ch": "賦樂旅居",
+    "name_en": "HOTEL PROVERBS TAIPEI",
+    "phone": "02-27111118"
+  },
+  {
+    "id": 189,
+    "name_ch": "台北中山雅樂軒酒店",
+    "name_en": "Aloft Taipei Zhongshan",
+    "phone": "02-77439999"
+  },
+  {
+    "id": 526,
+    "name_ch": "台北星辰旅館",
+    "name_en": "TAIPEI CITIZEN HOTEL",
+    "phone": "02-23971377"
+  },
+  {
+    "id": 388,
+    "name_ch": "新驛旅店西門捷運店",
+    "name_en": "Cityinn Hotel Plus - Ximending Branch",
+    "phone": "02-77252288"
+  },
+  {
+    "id": 490,
+    "name_ch": "麗都大飯店",
+    "name_en": "Rido Hotel",
+    "phone": "02-27065600"
+  },
+  {
+    "id": 598,
+    "name_ch": "力歐時尚旅館西門館",
+    "name_en": "LIO HOTEL XIMEN",
+    "phone": "02-23889855"
+  },
+  {
+    "id": 515,
+    "name_ch": "上賓大飯店",
+    "name_en": "VIP HOTEL",
+    "phone": "02-25113232"
+  },
+  {
+    "id": 424,
+    "name_ch": "友徠精品旅館",
+    "name_en": "Uline Boutique Motel",
+    "phone": "02-26510101"
+  },
+  {
+    "id": 272,
+    "name_ch": "浩室物業1館",
+    "name_en": "MeetingMates",
+    "phone": "02-77553617"
+  },
+  {
+    "id": 61,
+    "name_ch": "希爾商旅台北館",
+    "name_en": "HotelsHere,Taipei",
+    "phone": "02-25678858"
+  },
+  {
+    "id": 206,
+    "name_ch": "旅樂序精品旅館二館",
+    "name_en": "HOTEL RELAX2",
+    "phone": "02-23757555"
+  },
+  {
+    "id": 584,
+    "name_ch": "國際大旅館",
+    "name_en": "INTERNATIONAL HOTEL",
+    "phone": "02-28617100"
+  },
+  {
+    "id": 421,
+    "name_ch": "寶格利時尚旅館",
+    "name_en": "BURGARY HOTEL",
+    "phone": "02-23821314"
+  },
+  {
+    "id": 365,
+    "name_ch": "香樹花園酒店",
+    "name_en": "S-AURA HOTEL",
+    "phone": "02-85023955"
+  },
+  {
+    "id": 183,
+    "name_ch": "台灣柒天精品旅店",
+    "name_en": "Sevenday Hotel",
+    "phone": "02-23085222"
+  },
+  {
+    "id": 356,
+    "name_ch": "橙舍背包客國際青年旅館",
+    "name_en": "Taipei City Hostel",
+    "phone": "02-23119559"
+  },
+  {
+    "id": 110,
+    "name_ch": "藝築文旅開封館",
+    "name_en": "Artinn Hotel",
+    "phone": "02-23312986"
+  },
+  {
+    "id": 320,
+    "name_ch": "方舟旅店",
+    "name_en": "ARK HOTEL",
+    "phone": "02-23912600"
+  },
+  {
+    "id": 8,
+    "name_ch": "太子文旅-修齊館",
+    "name_en": "Academy Hotel-Hsiu Chi",
+    "phone": "02-23631066"
+  },
+  {
+    "id": 522,
+    "name_ch": "春天酒店",
+    "name_en": "Spring City Resort",
+    "phone": "02-28924546"
+  },
+  {
+    "id": 127,
+    "name_ch": "玩行旅 台北館",
+    "name_en": "wowhappy-taipei",
+    "phone": "02-23212680"
+  },
+  {
+    "id": 491,
+    "name_ch": "嘉賓閣旅館",
+    "name_en": "Jia Bin Ger Hot Spring Resorts Hotel",
+    "phone": "02-28930055"
+  },
+  {
+    "id": 314,
+    "name_ch": "台北慕軒飯店，臻品之選",
+    "name_en": "Madison Taipei, a Tribute Portfolio Hotel",
+    "phone": "02-77266699"
+  },
+  {
+    "id": 435,
+    "name_ch": "美麗信花園酒店",
+    "name_en": "Miramar Garden Taipei",
+    "phone": "02-87728800"
+  },
+  {
+    "id": 228,
+    "name_ch": "漫旅時光",
+    "name_en": "Travel Time hotel",
+    "phone": "02-25617711"
+  },
+  {
+    "id": 107,
+    "name_ch": "美亞商旅",
+    "name_en": "MAYER INN",
+    "phone": "02-23313001"
+  },
+  {
+    "id": 620,
+    "name_ch": "龍山旅社",
+    "name_en": "LongShan Inn",
+    "phone": "02-23064990"
+  },
+  {
+    "id": 316,
+    "name_ch": "龍蝦先生的秘密巢穴",
+    "name_en": "The Box Hotel",
+    "phone": "02-25558752"
+  },
+  {
+    "id": 495,
+    "name_ch": "小雅旅店",
+    "name_en": "SHOW ART HOTEL",
+    "phone": "02-27631122"
+  },
+  {
+    "id": 249,
+    "name_ch": "天雲旅棧台北基河",
+    "name_en": "Tango Hotel Taipei JiHe",
+    "phone": "02-28856666"
+  },
+  {
+    "id": 231,
+    "name_ch": "日日吉旅店",
+    "name_en": "Lucky One Hostel",
+    "phone": "02-25991787"
+  },
+  {
+    "id": 16,
+    "name_ch": "北投晶泉丰旅",
+    "name_en": "Wellspring by Silks Beitou",
+    "phone": "02-66108000"
+  },
+  {
+    "id": 484,
+    "name_ch": "丹迪旅店-大安森林公園店",
+    "name_en": "Dandy Hotel Dann Park Branch",
+    "phone": "02-27076899"
+  },
+  {
+    "id": 13,
+    "name_ch": "天雲旅棧台北開封",
+    "name_en": "Tianyun Hotel Taipei Kaifeng",
+    "phone": "02-23811111"
+  },
+  {
+    "id": 167,
+    "name_ch": "泊居旅店二館",
+    "name_en": "OURS INN II",
+    "phone": "02-25417766"
+  },
+  {
+    "id": 450,
+    "name_ch": "享住旅店 Just Live Inn",
+    "name_en": "Just Live Inn",
+    "phone": "02-23713151"
+  },
+  {
+    "id": 572,
+    "name_ch": "老爺商務會館",
+    "name_en": "RoyalInn Taipei Nanxi",
+    "phone": "02-25316171"
+  },
+  {
+    "id": 192,
+    "name_ch": "旅晨行旅",
+    "name_en": "RE-CHANGE",
+    "phone": "02-23116388"
+  },
+  {
+    "id": 259,
+    "name_ch": "台北美福大飯店",
+    "name_en": "Grand Mayfull Hotel Taipei",
+    "phone": "02-77223399"
+  },
+  {
+    "id": 1,
+    "name_ch": "?朗旅宿",
+    "name_en": "AKA HOTEL",
+    "phone": "02-23418828"
+  },
+  {
+    "id": 335,
+    "name_ch": "意芙旅店",
+    "name_en": "IF inn",
+    "phone": "02-25532133"
+  },
+  {
+    "id": 451,
+    "name_ch": "洛碁大飯店慶天閣",
+    "name_en": "Green World Sansui",
+    "phone": "02-25971281"
+  },
+  {
+    "id": 6,
+    "name_ch": "雀客藏居台北內湖",
+    "name_en": "CHECK inn SELECT Taipei NeiHu",
+    "phone": "02-27956977"
+  },
+  {
+    "id": 105,
+    "name_ch": "所在行旅",
+    "name_en": "Urban Abode",
+    "phone": "02-77552077"
+  },
+  {
+    "id": 461,
+    "name_ch": "美代溫泉飯店",
+    "name_en": "BEAUTYAGE SPRING HOTEL",
+    "phone": "02-28912174"
+  },
+  {
+    "id": 408,
+    "name_ch": "新舍商旅-林森館",
+    "name_en": "XINSHE Hotel Linsen",
+    "phone": "02-77431000"
+  },
+  {
+    "id": 379,
+    "name_ch": "雀客旅館台北內湖",
+    "name_en": "CHECKinn Taipei NeiHu",
+    "phone": "02-87925319"
+  },
+  {
+    "id": 46,
+    "name_ch": "立和商務旅館-漢口館",
+    "name_en": "LIHO HOTEL-HanKou",
+    "phone": "02-23613350"
+  },
+  {
+    "id": 564,
+    "name_ch": "五月家青旅台大館",
+    "name_en": "May Rooms Taipei NTU Gongguan Branch",
+    "phone": "02-23652284"
+  },
+  {
+    "id": 514,
+    "name_ch": "黛芬旅館",
+    "name_en": "TAIFEN HOTEL",
+    "phone": "02-23719751"
+  },
+  {
+    "id": 168,
+    "name_ch": "慶爾喜旅館長沙一館",
+    "name_en": "CheersLoft",
+    "phone": "02-77309920"
+  },
+  {
+    "id": 357,
+    "name_ch": "六福居",
+    "name_en": "Leofoo Residences",
+    "phone": "02-77010165"
+  },
+  {
+    "id": 34,
+    "name_ch": "客憩旅宿",
+    "name_en": "COZY HOME",
+    "phone": "02-23116118"
+  },
+  {
+    "id": 89,
+    "name_ch": "在家行旅",
+    "name_en": "At Home",
+    "phone": "02-25413959"
+  },
+  {
+    "id": 520,
+    "name_ch": "香城大飯店",
+    "name_en": "CHARMING CITY HOTEL",
+    "phone": "02-27049546"
+  },
+  {
+    "id": 534,
+    "name_ch": "儷萊飯店(普亨萊大飯店)",
+    "name_en": "Taipei toy hotel",
+    "phone": "02-23111440"
+  },
+  {
+    "id": 288,
+    "name_ch": "瘋台北青旅",
+    "name_en": "FUN INN TAIPEI",
+    "phone": "02-23821818"
+  },
+  {
+    "id": 185,
+    "name_ch": "台北臥客旅店",
+    "name_en": "WE COME HOSTEL",
+    "phone": "02-25557177"
+  },
+  {
+    "id": 66,
+    "name_ch": "城市商旅北門二館",
+    "name_en": "City Siutes Beimen II",
+    "phone": "02-25525777"
+  },
+  {
+    "id": 406,
+    "name_ch": "宜津美侖大飯店",
+    "name_en": "PARK TAIPEI HOTEL",
+    "phone": "02-55793888"
+  },
+  {
+    "id": 19,
+    "name_ch": "日光樂居成都館",
+    "name_en": "Funstay Inn(Cheng Du)",
+    "phone": "02-23886898"
+  },
+  {
+    "id": 33,
+    "name_ch": "天閣酒店(台北林森)",
+    "name_en": "Tango HOTEL Taipei LinSen",
+    "phone": "02-25319999"
+  },
+  {
+    "id": 244,
+    "name_ch": "丰居旅店忠孝館",
+    "name_en": "VIA HOTEL ZHONGXIAO",
+    "phone": "02-77116368"
+  },
+  {
+    "id": 134,
+    "name_ch": "109 Inn Taipei 台北109旅店",
+    "name_en": "109 Inn Taipei",
+    "phone": "0905-972109"
+  },
+  {
+    "id": 287,
+    "name_ch": "承攜行旅台北復北館",
+    "name_en": "Guide Hotel Taipei Fuxing N.",
+    "phone": "02-27122155"
+  },
+  {
+    "id": 430,
+    "name_ch": "伊倫商務旅館",
+    "name_en": "ERIN HOTEL",
+    "phone": "02-25076666"
+  },
+  {
+    "id": 601,
+    "name_ch": "馥悅溫泉酒店",
+    "name_en": "Rich&Free Hotel-Beitou",
+    "phone": "02-28969798"
+  },
+  {
+    "id": 212,
+    "name_ch": "夾腳拖的家長安122",
+    "name_en": "Flip Flop Hostel Garden",
+    "phone": "02-25585050"
+  },
+  {
+    "id": 173,
+    "name_ch": "合星旅館",
+    "name_en": "Star Hostel East",
+    "phone": "02-27218225"
+  },
+  {
+    "id": 382,
+    "name_ch": "台北W飯店",
+    "name_en": "W Taipei",
+    "phone": "02-77038888"
+  },
+  {
+    "id": 482,
+    "name_ch": "貴都飯店",
+    "name_en": "CRYSTAL HOTEL",
+    "phone": "02-23029345"
+  },
+  {
+    "id": 31,
+    "name_ch": "瀚寓夏天",
+    "name_en": "Hanns Summer Hotel",
+    "phone": "02-87583777"
+  },
+  {
+    "id": 203,
+    "name_ch": "瑪奇商務旅店",
+    "name_en": "MACCHI HOTEL",
+    "phone": "02-29321000"
+  },
+  {
+    "id": 549,
+    "name_ch": "金財神旅館",
+    "name_en": "King Regency Hotel",
+    "phone": "02-23110066"
+  },
+  {
+    "id": 326,
+    "name_ch": "和逸 台北忠孝館",
+    "name_en": "Cozzi",
+    "phone": "02-77253399"
+  },
+  {
+    "id": 438,
+    "name_ch": "喜瑞飯店",
+    "name_en": "Ambience Hotel",
+    "phone": "02-25410077"
+  },
+  {
+    "id": 531,
+    "name_ch": "瑞華旅社",
+    "name_en": "SWI HWA HOTEL",
+    "phone": "02-27413147"
+  },
+  {
+    "id": 133,
+    "name_ch": "幸福蘋果旅店",
+    "name_en": "Lucky Apple Hotel",
+    "phone": "02-23117877"
+  },
+  {
+    "id": 295,
+    "name_ch": "洛碁大飯店驛",
+    "name_en": "Green World Taipei Station",
+    "phone": "02-23819199"
+  },
+  {
+    "id": 456,
+    "name_ch": "台北商旅慶城館",
+    "name_en": "Les Suites Taipei (Ching-cheng)",
+    "phone": "02-87127589"
+  },
+  {
+    "id": 256,
+    "name_ch": "甄美精品商旅",
+    "name_en": "Hotel Bfun",
+    "phone": "02-25639696"
+  },
+  {
+    "id": 339,
+    "name_ch": "東驛商務旅館",
+    "name_en": "E-HOUSE hotel",
+    "phone": "02-23831999"
+  },
+  {
+    "id": 367,
+    "name_ch": "瑞沂國際飯店",
+    "name_en": "Ruijiu International Hotel",
+    "phone": "0911-141111"
+  },
+  {
+    "id": 21,
+    "name_ch": "梧邸酒店台北杭州",
+    "name_en": "ODD Hotel Taipei HangZhou",
+    "phone": "02-23933598"
+  },
+  {
+    "id": 254,
+    "name_ch": "家賓大旅社",
+    "name_en": "JIA BIN HOTEL",
+    "phone": "02-29325915"
+  },
+  {
+    "id": 366,
+    "name_ch": "西門航棧旅館",
+    "name_en": "Ximen Airline Hotel",
+    "phone": "02-23880777"
+  },
+  {
+    "id": 555,
+    "name_ch": "國聯大飯店",
+    "name_en": "United Hotel",
+    "phone": "02-27731515"
+  },
+  {
+    "id": 67,
+    "name_ch": "安捷國際公寓酒店",
+    "name_en": "AJ Residence",
+    "phone": "02-25592900"
+  },
+  {
+    "id": 318,
+    "name_ch": "蜂巢 Bee House",
+    "name_en": "Bee House Hotel",
+    "phone": "02-25599000"
+  },
+  {
+    "id": 85,
+    "name_ch": "悅心旅",
+    "name_en": "Yes Taipei Hotel",
+    "phone": "02-25591525"
+  },
+  {
+    "id": 540,
+    "name_ch": "悅來旅館",
+    "name_en": "YUEH LAI HOTEL",
+    "phone": "02-23110066"
+  },
+  {
+    "id": 171,
+    "name_ch": "智慧環境會館-菁山遊憩區",
+    "name_en": "Intelligent Environmental Hotel",
+    "phone": "02-28625116"
+  },
+  {
+    "id": 389,
+    "name_ch": "立德北投溫泉飯店",
+    "name_en": "Li De Bei Tou Hot Spring Hotel",
+    "phone": "02-28973611"
+  },
+  {
+    "id": 276,
+    "name_ch": "朵兒旅館",
+    "name_en": "Dor HOTEL",
+    "phone": "02-25232699"
+  },
+  {
+    "id": 137,
+    "name_ch": "艾爾行旅",
+    "name_en": "HEJ",
+    "phone": "02-27418080"
+  },
+  {
+    "id": 587,
+    "name_ch": "真珠賓館",
+    "name_en": "JEN JU HOTEL",
+    "phone": "02-28127971"
+  },
+  {
+    "id": 476,
+    "name_ch": "乃晶旅社",
+    "name_en": "Nai Jing Hotel",
+    "phone": "02-23043795"
+  },
+  {
+    "id": 398,
+    "name_ch": "探索汽車旅館南港館",
+    "name_en": "Tansuo Dingji Hotel",
+    "phone": "02-26537727"
+  },
+  {
+    "id": 460,
+    "name_ch": "太豪大飯店",
+    "name_en": "TAI HOPE HOTEL",
+    "phone": "02-27195152"
+  },
+  {
+    "id": 289,
+    "name_ch": "沃田旅店",
+    "name_en": "Mellowfields Hotel",
+    "phone": "02-28752288"
+  },
+  {
+    "id": 222,
+    "name_ch": "詩漫精品旅館",
+    "name_en": "Smile Inn",
+    "phone": "02-23820111"
+  },
+  {
+    "id": 361,
+    "name_ch": "承攜行旅台北信義館",
+    "name_en": "GUIDE HOTEL-Taipei XinYi",
+    "phone": "02-23453511"
+  },
+  {
+    "id": 178,
+    "name_ch": "儷客旅店-站前店",
+    "name_en": "Click Hotel Taipei Main Station Branch",
+    "phone": "02-23118081"
+  },
+  {
+    "id": 493,
+    "name_ch": "友華賓館",
+    "name_en": "BEST HOTEL",
+    "phone": "02-27630505"
+  },
+  {
+    "id": 488,
+    "name_ch": "密都大飯店",
+    "name_en": "MEADOW HOTEL",
+    "phone": "02-25068866"
+  },
+  {
+    "id": 146,
+    "name_ch": "正是旅館",
+    "name_en": "Just Inn Taipei（City Hall）",
+    "phone": "02-23718230"
+  },
+  {
+    "id": 532,
+    "name_ch": "凱統大飯店",
+    "name_en": "KDM Hotel",
+    "phone": "02-27211162"
+  },
+  {
+    "id": 260,
+    "name_ch": "台北六福萬怡酒店",
+    "name_en": "Courtyard by Marriott Taipei",
+    "phone": "02-21716565"
+  },
+  {
+    "id": 613,
+    "name_ch": "大榮大旅社",
+    "name_en": "EVER GREEN HOTEL",
+    "phone": "02-23316527"
+  },
+  {
+    "id": 264,
+    "name_ch": "約克旅店",
+    "name_en": "york design hotel",
+    "phone": "02-23705528"
+  },
+  {
+    "id": 380,
+    "name_ch": "北投麗禧溫泉酒店",
+    "name_en": "Grand View Resort Beitou",
+    "phone": "02-28988888"
+  },
+  {
+    "id": 162,
+    "name_ch": "吉泰旅店",
+    "name_en": "GREATT HOTEL",
+    "phone": "02-28822278"
+  },
+  {
+    "id": 194,
+    "name_ch": "尚美精旅",
+    "name_en": "HOTEL IJOURNEY",
+    "phone": "02-25230188"
+  },
+  {
+    "id": 474,
+    "name_ch": "新凱飯店",
+    "name_en": "SILKEN HOTEL",
+    "phone": "02-25855000"
+  },
+  {
+    "id": 239,
+    "name_ch": "丰居旅店北車館",
+    "name_en": "Via Hotel Taipei Station",
+    "phone": "02-23142121"
+  },
+  {
+    "id": 574,
+    "name_ch": "吉緻行旅天津館",
+    "name_en": "G Hotel Tianjin Street",
+    "phone": "02-25365678"
+  },
+  {
+    "id": 370,
+    "name_ch": "富驛時尚酒店　",
+    "name_en": "FX HOTEL",
+    "phone": "02-55720777"
+  },
+  {
+    "id": 88,
+    "name_ch": "慶爾喜旅館",
+    "name_en": "CheersHotel",
+    "phone": "02-77309920"
+  },
+  {
+    "id": 472,
+    "name_ch": "大新飯店",
+    "name_en": "Dasin Hotel",
+    "phone": "02-25068866"
+  },
+  {
+    "id": 63,
+    "name_ch": "米窩飯店-站前",
+    "name_en": "Meworld Hotel-Taipei Main Station",
+    "phone": "02-23810028"
+  },
+  {
+    "id": 560,
+    "name_ch": "亞都麗緻大飯店",
+    "name_en": "The Landis Taipei",
+    "phone": "02-25971234"
+  },
+  {
+    "id": 538,
+    "name_ch": "儷萊旅館",
+    "name_en": "Relite Hotel",
+    "phone": "02-23111440"
+  },
+  {
+    "id": 45,
+    "name_ch": "摩莎曼拉商務旅館-西門館",
+    "name_en": "Mosha Hotel-Ximen",
+    "phone": "02-23613350"
+  },
+  {
+    "id": 518,
+    "name_ch": "新榮大旅社",
+    "name_en": "SHIN RONG HOTEL",
+    "phone": "02-28812531"
+  },
+  {
+    "id": 215,
+    "name_ch": "進綵商旅",
+    "name_en": "D.G.Hotel",
+    "phone": "02-25536711"
+  },
+  {
+    "id": 95,
+    "name_ch": "豪城商旅民生館",
+    "name_en": "Hope City MingSheng Hotel",
+    "phone": "02-27137078"
+  },
+  {
+    "id": 545,
+    "name_ch": "洛碁大飯店新仕界",
+    "name_en": "NEW WORLD HOTEL",
+    "phone": "02-23118863"
+  },
+  {
+    "id": 108,
+    "name_ch": "天閣酒店台北士林",
+    "name_en": "The Tango Hotel Taipei Shilin",
+    "phone": "02-28866888"
+  },
+  {
+    "id": 417,
+    "name_ch": "台北青年國際旅館",
+    "name_en": "Y Hotel Taipei",
+    "phone": "02-23113201"
+  },
+  {
+    "id": 573,
+    "name_ch": "建山大旅社",
+    "name_en": "Jianshan Hotel",
+    "phone": "02-25520680"
+  },
+  {
+    "id": 422,
+    "name_ch": "東門大旅社",
+    "name_en": "DONG MEN HOTEL",
+    "phone": "02-23560210"
+  },
+  {
+    "id": 553,
+    "name_ch": "台北寒舍喜來登大飯店",
+    "name_en": "Sheraton Grand Taipei Hotel",
+    "phone": "02-23215511"
+  },
+  {
+    "id": 541,
+    "name_ch": "北城大飯店",
+    "name_en": "CITY HOTEL TAIPEI",
+    "phone": "02-25017601"
+  },
+  {
+    "id": 52,
+    "name_ch": "番茄行旅",
+    "name_en": "Tomato TTT INN",
+    "phone": "02-25555930"
+  },
+  {
+    "id": 496,
+    "name_ch": "台北遠東香格里拉",
+    "name_en": "Shangri-La Far Eastern, Taipei",
+    "phone": "02-23788888"
+  },
+  {
+    "id": 207,
+    "name_ch": "東門3號膠囊旅店",
+    "name_en": "Travel Fun Inn",
+    "phone": "02-23583299"
+  },
+  {
+    "id": 247,
+    "name_ch": "台北天晴旅店",
+    "name_en": "Sunny Hostel",
+    "phone": "02-23319391"
+  },
+  {
+    "id": 368,
+    "name_ch": "台北西門町意舍酒店",
+    "name_en": "amba Taipei Ximending",
+    "phone": "02-23755111"
+  },
+  {
+    "id": 606,
+    "name_ch": "東龍大飯店",
+    "name_en": "EAST DRAGON HOTEL",
+    "phone": "02-23116969"
+  },
+  {
+    "id": 344,
+    "name_ch": "儷夏商旅",
+    "name_en": "MUZIK HOTEL",
+    "phone": "02-23116168"
+  },
+  {
+    "id": 199,
+    "name_ch": "樂山水靜旅館 OrigInn",
+    "name_en": "OrigInn",
+    "phone": "02-25588843"
+  },
+  {
+    "id": 82,
+    "name_ch": "和苑三井花園飯店 台北忠孝",
+    "name_en": "MGH Mitsui Garden Hotel Taipei Zhongxiao",
+    "phone": "02-27811131"
+  },
+  {
+    "id": 590,
+    "name_ch": "嘉榮旅社",
+    "name_en": "JIA RONG HOTEL",
+    "phone": "02-25585887"
+  },
+  {
+    "id": 577,
+    "name_ch": "華冠商旅HOTEL",
+    "name_en": "HWA GUAN HOTEL",
+    "phone": "02-23616076"
+  },
+  {
+    "id": 290,
+    "name_ch": "凡登商旅●二館",
+    "name_en": "Vendome Hotel II",
+    "phone": "02-87710852"
+  },
+  {
+    "id": 351,
+    "name_ch": "西門邑居自由旅行會館",
+    "name_en": "Easy Stay Ximen Backpackers Guest House",
+    "phone": "02-23616167"
+  },
+  {
+    "id": 558,
+    "name_ch": "慕居行旅",
+    "name_en": "Members Hotel at Taipei 101",
+    "phone": "02-27295828"
+  },
+  {
+    "id": 443,
+    "name_ch": "高雅賓館",
+    "name_en": "ELEGANCE HOTEL",
+    "phone": "02-27388947"
+  },
+  {
+    "id": 39,
+    "name_ch": "家美瑞品 台北",
+    "name_en": "JIAMEI HOTEL TAIPEI",
+    "phone": "02-23581234"
+  },
+  {
+    "id": 64,
+    "name_ch": "喜園旅館",
+    "name_en": "XimenGarden",
+    "phone": "02-77309920"
+  },
+  {
+    "id": 336,
+    "name_ch": "三隻老虎青年旅館",
+    "name_en": "TRIPLE TIGER HOSTEL",
+    "phone": "02-23755299"
+  },
+  {
+    "id": 385,
+    "name_ch": "日勝生加賀屋國際溫泉飯店",
+    "name_en": "Radium-Kagaya",
+    "phone": "02-28911111"
+  },
+  {
+    "id": 391,
+    "name_ch": "金都精緻溫泉飯店",
+    "name_en": "Jin Dou Jingzhi Hot Spring Hotel",
+    "phone": "02-28911228"
+  },
+  {
+    "id": 378,
+    "name_ch": "雀客快捷台北車站",
+    "name_en": "CHECKinn Express Taipei Station",
+    "phone": "02-25590577"
+  },
+  {
+    "id": 334,
+    "name_ch": "老爺會館台北林森",
+    "name_en": "Royal Inn Taipei Linsen",
+    "phone": "02-25676336"
+  },
+  {
+    "id": 513,
+    "name_ch": "長春精品旅館",
+    "name_en": "EverGreen Hotel",
+    "phone": "02-27188268"
+  },
+  {
+    "id": 115,
+    "name_ch": "台北大直英迪格酒店",
+    "name_en": "HOTEL INDIGO TAIPEI NORTH",
+    "phone": "02-35187777"
+  },
+  {
+    "id": 431,
+    "name_ch": "天閣酒店台北信義",
+    "name_en": "Tango HOTEL Taipei XinYi",
+    "phone": "02-25288000"
+  },
+  {
+    "id": 508,
+    "name_ch": "客來思樂行旅",
+    "name_en": "CHRYSLER HOTEL",
+    "phone": "02-23626555"
+  },
+  {
+    "id": 602,
+    "name_ch": "背包棧旅店西門店",
+    "name_en": "backpackers hostel",
+    "phone": "02-89783666"
+  },
+  {
+    "id": 161,
+    "name_ch": "米窩飯店-大安",
+    "name_en": "Meworld Hotel-Daan",
+    "phone": "02-27520006"
+  },
+  {
+    "id": 197,
+    "name_ch": "陽光士林珮柏旅館",
+    "name_en": "SUNSHINE SHIHLIN PAPER HOTEL",
+    "phone": "02-28817588"
+  },
+  {
+    "id": 323,
+    "name_ch": "橙舍青年旅館（臺北二館）",
+    "name_en": "TW Hostel",
+    "phone": "02-23119559"
+  },
+  {
+    "id": 299,
+    "name_ch": "拾光行旅",
+    "name_en": "LUMOS INN",
+    "phone": "02-25574999"
+  },
+  {
+    "id": 129,
+    "name_ch": "碩城文旅",
+    "name_en": "SC Hotel",
+    "phone": "02-21001023"
+  },
+  {
+    "id": 359,
+    "name_ch": "西門星辰精典大飯店",
+    "name_en": "Ximen Citizen Hotel",
+    "phone": "02-23831123"
+  },
+  {
+    "id": 268,
+    "name_ch": "雀客旅館台北南京",
+    "name_en": "CHECK inn Taipei Nanjing",
+    "phone": "02-25161610"
+  },
+  {
+    "id": 542,
+    "name_ch": "千慧旅館",
+    "name_en": "C.H. HOTEL",
+    "phone": "02-25552451"
+  },
+  {
+    "id": 369,
+    "name_ch": "銀座飯店",
+    "name_en": "GINZA HOTEL",
+    "phone": "02-25627733"
+  },
+  {
+    "id": 76,
+    "name_ch": "森浩文旅-STEP INN",
+    "name_en": "STEP INN",
+    "phone": "02-27609090"
+  },
+  {
+    "id": 170,
+    "name_ch": "城市商旅 北門館",
+    "name_en": "City Siutes Beimen",
+    "phone": "02-25525777"
+  },
+  {
+    "id": 265,
+    "name_ch": "鉑泊客",
+    "name_en": "POSHPACKER HOTEL",
+    "phone": "02-23755555"
+  },
+  {
+    "id": 128,
+    "name_ch": "南港老爺行旅",
+    "name_en": "The Place Taipei",
+    "phone": "02-77500588"
+  },
+  {
+    "id": 505,
+    "name_ch": "皇后旅社",
+    "name_en": "QUEEN HOTEL",
+    "phone": "02-25590489"
+  },
+  {
+    "id": 593,
+    "name_ch": "柯達大飯店台北一店",
+    "name_en": "Kodak Hotel, Taipei 1",
+    "phone": "02-25422222"
+  },
+  {
+    "id": 536,
+    "name_ch": "瑾旅南西",
+    "name_en": "Huada Hotel",
+    "phone": "02-25593232"
+  },
+  {
+    "id": 607,
+    "name_ch": "雀客藏居台北陽明山",
+    "name_en": "CHECK inn Select Taipei Yangmingshan",
+    "phone": "02-28616661"
+  },
+  {
+    "id": 355,
+    "name_ch": "洛碁大飯店建北館",
+    "name_en": "Green World Jianpei",
+    "phone": "02-25095151"
+  },
+  {
+    "id": 94,
+    "name_ch": "大湖璞旅",
+    "name_en": "Dahu Hotel",
+    "phone": "02-26338555"
+  },
+  {
+    "id": 180,
+    "name_ch": "阿樹國際旅店",
+    "name_en": "ARTREE HOTEL",
+    "phone": "02-25787728"
+  },
+  {
+    "id": 124,
+    "name_ch": "小角落旅店",
+    "name_en": "Corner Hostel",
+    "phone": "02-25991699"
+  },
+  {
+    "id": 79,
+    "name_ch": "格拉斯麗台北飯店",
+    "name_en": "HOTEL GRACERY TAIPEI",
+    "phone": "02-23220118"
+  },
+  {
+    "id": 28,
+    "name_ch": "歐法行旅",
+    "name_en": "O Fun Hotel",
+    "phone": "02-23711333"
+  },
+  {
+    "id": 159,
+    "name_ch": "苓旅松山小巨蛋館",
+    "name_en": "Lininn tpan",
+    "phone": "0977-694944"
+  },
+  {
+    "id": 285,
+    "name_ch": "天閣酒店台北復興",
+    "name_en": "Tango Hotel",
+    "phone": "02-87128000"
+  },
+  {
+    "id": 487,
+    "name_ch": "百悅旅社",
+    "name_en": "Pai Yueh Hotel",
+    "phone": "02-23881792"
+  },
+  {
+    "id": 445,
+    "name_ch": "城市商旅-台北南西館",
+    "name_en": "CITY SUITES Taipei Nanxi",
+    "phone": "02-25507722"
+  },
+  {
+    "id": 154,
+    "name_ch": "城鄉旅坊台北",
+    "name_en": "Bon Hotel Taipei",
+    "phone": "02-25029955"
+  },
+  {
+    "id": 332,
+    "name_ch": "和逸．台北民生館",
+    "name_en": "Hotel Cozzi Mingsheng Taipei",
+    "phone": "02-77063399"
+  },
+  {
+    "id": 98,
+    "name_ch": "盤古捷旅",
+    "name_en": "PANCO HOTEL",
+    "phone": "02-25671001"
+  },
+  {
+    "id": 610,
+    "name_ch": "夜光商旅",
+    "name_en": "YESINN HOTEL",
+    "phone": "02-23815059"
+  },
+  {
+    "id": 544,
+    "name_ch": "福華大飯店",
+    "name_en": "Howard Plaza Hotel",
+    "phone": "02-27002323"
+  },
+  {
+    "id": 4,
+    "name_ch": "合洋背包客棧",
+    "name_en": "HO-YA",
+    "phone": "02-23881505"
+  },
+  {
+    "id": 588,
+    "name_ch": "富粧商務旅店",
+    "name_en": "Fuchang Hotel",
+    "phone": "02-23711247"
+  },
+  {
+    "id": 71,
+    "name_ch": "日野苑",
+    "name_en": "Hinoen Hotel",
+    "phone": "02-23889998"
+  },
+  {
+    "id": 358,
+    "name_ch": "西門星辰大飯店",
+    "name_en": "Ximen Citizen Hotel",
+    "phone": "02-23898898"
+  },
+  {
+    "id": 30,
+    "name_ch": "福泰桔子商務旅館西門漢中店",
+    "name_en": "Orange Hotel Ximen Hanzhong",
+    "phone": "02-23811155"
+  },
+  {
+    "id": 576,
+    "name_ch": "獅城旅館",
+    "name_en": "LION PALACE HOTEL",
+    "phone": "02-25591231"
+  },
+  {
+    "id": 111,
+    "name_ch": "野趣光延旅館",
+    "name_en": "T.O HOTEL",
+    "phone": "02-23140202"
+  },
+  {
+    "id": 324,
+    "name_ch": "台北艾麗酒店",
+    "name_en": "Humble House Taipei",
+    "phone": "02-66318000"
+  },
+  {
+    "id": 248,
+    "name_ch": "峻美精旅",
+    "name_en": "Hotel Bnight",
+    "phone": "02-25312338"
+  },
+  {
+    "id": 524,
+    "name_ch": "唐門客棧",
+    "name_en": "DOWN TOWN HOTEL",
+    "phone": "02-23963322"
+  },
+  {
+    "id": 567,
+    "name_ch": "力歐時尚旅館",
+    "name_en": "LIO HOTEL",
+    "phone": "02-23145296"
+  },
+  {
+    "id": 160,
+    "name_ch": "台北宿之酒店．臻品之選",
+    "name_en": "SUZ & Catorze Taipei, a Tribute Portfolio Hotel",
+    "phone": "02-23755511"
+  },
+  {
+    "id": 174,
+    "name_ch": "和昌商務旅館台北西門館",
+    "name_en": "sunrise business hotel ximen",
+    "phone": "02-23088828"
+  },
+  {
+    "id": 59,
+    "name_ch": "慕誠行旅",
+    "name_en": "Work Inn",
+    "phone": "02-27252168"
+  },
+  {
+    "id": 412,
+    "name_ch": "東鑫商務旅館",
+    "name_en": "EASTERN STAR HOTEL",
+    "phone": "02-87736638"
+  },
+  {
+    "id": 169,
+    "name_ch": "慶爾喜旅館長沙二館",
+    "name_en": "CheersLoft",
+    "phone": "02-77309920"
+  },
+  {
+    "id": 245,
+    "name_ch": "姆提文創旅店",
+    "name_en": "Nihao Cafe Hotel",
+    "phone": "02-23897563"
+  },
+  {
+    "id": 65,
+    "name_ch": "台北捷運-北投會館(捷之旅)",
+    "name_en": "Metro Taipei-Beitou Resort (Metro Inn)",
+    "phone": "02-28930105"
+  },
+  {
+    "id": 596,
+    "name_ch": "豪景大酒店",
+    "name_en": "Hotel Riverview Taipei",
+    "phone": "02-23113131"
+  },
+  {
+    "id": 340,
+    "name_ch": "天閣酒店(台北長安)",
+    "name_en": "The Tango Taipei ChangAn",
+    "phone": "02-25317777"
+  },
+  {
+    "id": 181,
+    "name_ch": "台北這地方微旅店",
+    "name_en": "Place Inn Taipei",
+    "phone": "02-25637522"
+  },
+  {
+    "id": 236,
+    "name_ch": "台北松山意舍酒店",
+    "name_en": "amba Taipei Songshan",
+    "phone": "02-26532828"
+  },
+  {
+    "id": 177,
+    "name_ch": "富裕自由旅店林森館",
+    "name_en": "RF HOTEL LINSEN",
+    "phone": "02-25671333"
+  },
+  {
+    "id": 383,
+    "name_ch": "天閣酒店(台北南西)",
+    "name_en": "Tango hotel Taipei NanShi",
+    "phone": "02-25679999"
+  },
+  {
+    "id": 2,
+    "name_ch": "晶棧行旅",
+    "name_en": "Zuum Inn",
+    "phone": "02-23895999"
+  },
+  {
+    "id": 407,
+    "name_ch": "皇家季節酒店2館",
+    "name_en": "SEASONS HOTEL ROYAL",
+    "phone": "02-25556488"
+  },
+  {
+    "id": 612,
+    "name_ch": "天成大飯店",
+    "name_en": "Cosmos Hotel TAIPEI",
+    "phone": "02-23617856"
+  },
+  {
+    "id": 571,
+    "name_ch": "富玉莊旅社",
+    "name_en": "Rich Zone Hotel",
+    "phone": "02-28822308"
+  },
+  {
+    "id": 70,
+    "name_ch": "寒居酒店 Humble Boutique Hotel",
+    "name_en": "Humble Boutique Hotel",
+    "phone": "02-66008000"
+  },
+  {
+    "id": 139,
+    "name_ch": "天閣酒店台北劍潭",
+    "name_en": "The Tango Hotel Taipei Jiantan",
+    "phone": "02-28862999"
+  },
+  {
+    "id": 120,
+    "name_ch": "城市商旅站前館",
+    "name_en": "City Suites-Main Station",
+    "phone": "02-25507000"
+  },
+  {
+    "id": 432,
+    "name_ch": "凱微精品旅館",
+    "name_en": "Kai Wei Boutique Hotel",
+    "phone": "02-25426879"
+  },
+  {
+    "id": 439,
+    "name_ch": "印石時尚旅館",
+    "name_en": "In-Stone Motel",
+    "phone": "02-86617070"
+  },
+  {
+    "id": 138,
+    "name_ch": "台北中山九昱希爾頓逸林酒店",
+    "name_en": "Double Tree by Hiton Taipei Zhongshan",
+    "phone": "02-66199999"
+  },
+  {
+    "id": 331,
+    "name_ch": "謙商旅-東門館",
+    "name_en": "Chaiin Hotel - Dongmen",
+    "phone": "02-23582520"
+  },
+  {
+    "id": 343,
+    "name_ch": "台北馥華商旅敦北館",
+    "name_en": "Simple+ hotel",
+    "phone": "02-66131300"
+  },
+  {
+    "id": 483,
+    "name_ch": "香城大飯店松山分店",
+    "name_en": "Charming City Hotel SungShan",
+    "phone": "02-27693969"
+  },
+  {
+    "id": 458,
+    "name_ch": "台北馥敦飯店",
+    "name_en": "Taipei Fullerton Hotel",
+    "phone": "02-27138181"
+  },
+  {
+    "id": 467,
+    "name_ch": "蒲園飯店",
+    "name_en": "Golden Garden Hotel",
+    "phone": "02-27530772"
+  },
+  {
+    "id": 130,
+    "name_ch": "金普頓大安酒店",
+    "name_en": "Kimpton Da An Hotel",
+    "phone": "02-27792000"
+  },
+  {
+    "id": 35,
+    "name_ch": "相鐵飯店台北西門",
+    "name_en": "SOTETSU TAIPEI XIMEN",
+    "phone": "02-23316203"
+  },
+  {
+    "id": 305,
+    "name_ch": "雀客旅館　",
+    "name_en": "CHECK INN　",
+    "phone": "02-77266277"
+  },
+  {
+    "id": 172,
+    "name_ch": "好駐旅館",
+    "name_en": "Hao Zhu Hotel",
+    "phone": "02-25213131"
+  },
+  {
+    "id": 60,
+    "name_ch": "侘侘行旅",
+    "name_en": "Workinn at Taipei Main Station",
+    "phone": "02-89782345"
+  },
+  {
+    "id": 68,
+    "name_ch": "陸號行旅萬年館",
+    "name_en": "hotel6 Wannien",
+    "phone": "02-23619069"
+  },
+  {
+    "id": 191,
+    "name_ch": "世民酒店台北北門",
+    "name_en": "citizenM Taipei North Gate",
+    "phone": "07-10161061"
+  },
+  {
+    "id": 195,
+    "name_ch": "柯達大飯店 台北長安",
+    "name_en": "K Hotels Chang-An",
+    "phone": "02-25169999"
+  },
+  {
+    "id": 5,
+    "name_ch": "在家行旅南西館",
+    "name_en": "At Home Hotel Nanxi",
+    "phone": "02-25413959"
+  },
+  {
+    "id": 48,
+    "name_ch": "慶爾喜旅館西門捷運館",
+    "name_en": "Cheershotel ZhongHua",
+    "phone": "02-77309920"
+  },
+  {
+    "id": 511,
+    "name_ch": "欣和大旅社",
+    "name_en": "SHIN HER HOTEL",
+    "phone": "02-23660105"
+  },
+  {
+    "id": 548,
+    "name_ch": "洛碁大飯店山水閣",
+    "name_en": "Green World Sansui",
+    "phone": "02-25971281"
+  },
+  {
+    "id": 309,
+    "name_ch": "皇家玫瑰旅館站前館",
+    "name_en": "Royal Rose Hotel Station",
+    "phone": "02-25217222"
+  },
+  {
+    "id": 530,
+    "name_ch": "喬合大飯店",
+    "name_en": "DEJA VU HOTEL",
+    "phone": "02-27765877"
+  },
+  {
+    "id": 243,
+    "name_ch": "西門希爾商旅",
+    "name_en": "HotelsHere, Ximen",
+    "phone": "02-23810081"
+  },
+  {
+    "id": 570,
+    "name_ch": "北門文旅",
+    "name_en": "Bayman Hotel",
+    "phone": "02-25567797"
+  },
+  {
+    "id": 599,
+    "name_ch": "曲水會館",
+    "name_en": "KYOTO HOTEL",
+    "phone": "02-28912151"
+  },
+  {
+    "id": 519,
+    "name_ch": "麗雅精品旅館",
+    "name_en": "Dear Hotel",
+    "phone": "02-25411133"
+  },
+  {
+    "id": 3,
+    "name_ch": "茶色部屋行旅 站前館",
+    "name_en": "Brown House Hotel",
+    "phone": "02-23822800"
+  },
+  {
+    "id": 561,
+    "name_ch": "三德大飯店",
+    "name_en": "Santos Hotel",
+    "phone": "02-25963111"
+  },
+  {
+    "id": 275,
+    "name_ch": "台北萬豪酒店",
+    "name_en": "Taipei Marriott Hotel",
+    "phone": "02-85029999"
+  },
+  {
+    "id": 198,
+    "name_ch": "洛碁大飯店南港館",
+    "name_en": "Green World NanGang",
+    "phone": "02-27893009"
+  },
+  {
+    "id": 503,
+    "name_ch": "旅居文旅-西門驛站",
+    "name_en": "Hub Hotel Ximen Inn",
+    "phone": "02-23880050"
+  },
+  {
+    "id": 43,
+    "name_ch": "台灣西鐵國際旅館",
+    "name_en": "SOLARIA NISHITETSU HOTEL TAIPEI XIMEN",
+    "phone": "02-23143939"
+  },
+  {
+    "id": 387,
+    "name_ch": "雀客旅館台北信義",
+    "name_en": "CHECK inn Taipei XinYi",
+    "phone": "02-23459777"
+  },
+  {
+    "id": 376,
+    "name_ch": "意寬精品旅館 HOME HOTEL",
+    "name_en": "HOME HOTEL",
+    "phone": "02-87890111"
+  },
+  {
+    "id": 238,
+    "name_ch": "米尼旅店",
+    "name_en": "miniinn",
+    "phone": "02-23881516"
+  },
+  {
+    "id": 464,
+    "name_ch": "函舍旅館",
+    "name_en": "HAN SHE HOTEL",
+    "phone": "02-23718812"
+  },
+  {
+    "id": 113,
+    "name_ch": "町記憶旅店3館",
+    "name_en": "CHO HOTEL 3",
+    "phone": "02-23709930"
+  },
+  {
+    "id": 562,
+    "name_ch": "葳皇時尚飯店",
+    "name_en": "V one Hotel",
+    "phone": "02-25575379"
+  },
+  {
+    "id": 502,
+    "name_ch": "艾捷天麗大飯店",
+    "name_en": "HEJ ARENA Hotel",
+    "phone": "02-25796162"
+  },
+  {
+    "id": 49,
+    "name_ch": "見潭璞旅",
+    "name_en": "Boutech Jiantan Hotel",
+    "phone": "02-28831777"
+  },
+  {
+    "id": 399,
+    "name_ch": "捷絲旅西門町店",
+    "name_en": "Just Sleep Ximending",
+    "phone": "02-23709000"
+  },
+  {
+    "id": 233,
+    "name_ch": "洛碁大飯店松山館",
+    "name_en": "Greenworld songshan",
+    "phone": "02-27837088"
+  },
+  {
+    "id": 271,
+    "name_ch": "艾特文旅",
+    "name_en": "ART&#39;OTEL",
+    "phone": "02-23885558"
+  },
+  {
+    "id": 166,
+    "name_ch": "睡覺盒子旅館",
+    "name_en": "Sleepbox Hostel",
+    "phone": "02-55713712"
+  },
+  {
+    "id": 583,
+    "name_ch": "西門大飯店",
+    "name_en": "XIMEN HOTEL",
+    "phone": "02-23819922"
+  },
+  {
+    "id": 328,
+    "name_ch": "品格子旅店",
+    "name_en": "Inn Cube",
+    "phone": "02-23114511"
+  },
+  {
+    "id": 14,
+    "name_ch": "樂爾公寓",
+    "name_en": "LORE HOTEL",
+    "phone": "02-25850006"
+  },
+  {
+    "id": 301,
+    "name_ch": "昇美精旅",
+    "name_en": "Hotel Bchic",
+    "phone": "02-25111399"
+  },
+  {
+    "id": 126,
+    "name_ch": "野趣旅舍 T.O.HOTEL",
+    "name_en": "T.O.HOTEL",
+    "phone": "02-25521300"
+  },
+  {
+    "id": 455,
+    "name_ch": "晶樺商務旅店",
+    "name_en": "JING HWA BUSINESS HOTEL",
+    "phone": "02-23048788"
+  },
+  {
+    "id": 149,
+    "name_ch": "懷特豪斯青年旅舍",
+    "name_en": "JIIZUHOSTEL",
+    "phone": "02-37656578"
+  },
+  {
+    "id": 501,
+    "name_ch": "帥客旅店",
+    "name_en": "Saual Keh Hotel",
+    "phone": "02-23223887"
+  },
+  {
+    "id": 22,
+    "name_ch": "台北大安伊普索酒店",
+    "name_en": "EPISODE Dann Taipei, JdV by Hyatt",
+    "phone": "02-27117268"
+  },
+  {
+    "id": 53,
+    "name_ch": "台北西門窩青年旅館",
+    "name_en": "Taipei ximenwow hostel",
+    "phone": "02-23315100"
+  },
+  {
+    "id": 190,
+    "name_ch": "皇家玫瑰旅館 雙城館",
+    "name_en": "Royal Rose Hotel Shuangcheng",
+    "phone": "02-25958077"
+  },
+  {
+    "id": 550,
+    "name_ch": "松林旅社",
+    "name_en": "SONG LIN HOTEL",
+    "phone": "02-23067122"
+  },
+  {
+    "id": 547,
+    "name_ch": "洛碁大飯店協美",
+    "name_en": "Green World Sansui",
+    "phone": "02-25971281"
+  },
+  {
+    "id": 74,
+    "name_ch": "雀客藏居台北南港",
+    "name_en": "CHECKinn Select Taipei NanGang",
+    "phone": "02-26512251"
+  },
+  {
+    "id": 416,
+    "name_ch": "神旺商務酒店",
+    "name_en": "San Want Residences",
+    "phone": "02-25115185"
+  },
+  {
+    "id": 81,
+    "name_ch": "JR東日本大飯店台北",
+    "name_en": "Hotel Metropolitan Premier Taipei",
+    "phone": "02-77500999"
+  },
+  {
+    "id": 444,
+    "name_ch": "芝山璞旅",
+    "name_en": "Archess Hotel",
+    "phone": "02-28332323"
+  },
+  {
+    "id": 214,
+    "name_ch": "在家行旅西門館",
+    "name_en": "At Home Hotel Ximen",
+    "phone": "02-23619000"
+  },
+  {
+    "id": 9,
+    "name_ch": "美好行旅北車漢口館",
+    "name_en": "WonderTime",
+    "phone": "02-23818008"
+  },
+  {
+    "id": 303,
+    "name_ch": "卡樂町旅店",
+    "name_en": "ColorMIX Hotel & Hostel",
+    "phone": "02-23826000"
+  },
+  {
+    "id": 118,
+    "name_ch": "天雲旅棧台北中山",
+    "name_en": "Tango Hotel Taipei Zhong Shan",
+    "phone": "02-25216666"
+  },
+  {
+    "id": 373,
+    "name_ch": "璞漣商務旅館西門店",
+    "name_en": "Hotel Puri Ximen Branch",
+    "phone": "02-23718616"
+  },
+  {
+    "id": 263,
+    "name_ch": "台北發現青年旅舍",
+    "name_en": "Taipei Discover Hostel",
+    "phone": "02-25980209"
+  },
+  {
+    "id": 187,
+    "name_ch": "亞太飯店 北投館",
+    "name_en": "Asia Pacific Hotel",
+    "phone": "02-28983088"
+  },
+  {
+    "id": 492,
+    "name_ch": "泉都溫泉會館",
+    "name_en": "CHYUAN DU SPRING RESORT",
+    "phone": "02-28960077"
+  },
+  {
+    "id": 428,
+    "name_ch": "香城大飯店豪悅分店",
+    "name_en": "HAPPINESS MOTEL",
+    "phone": "02-25177272"
+  },
+  {
+    "id": 393,
+    "name_ch": "玩行旅 大安分館",
+    "name_en": "Wowhappy Daan",
+    "phone": "02-87727862"
+  }
+]
