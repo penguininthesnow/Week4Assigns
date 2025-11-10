@@ -13,7 +13,7 @@ window.addEventListener("DOMContentLoaded", () =>{
     hotelForm.addEventListener("submit", function(e) {
         e.preventDefault();
         const id = document.getElementById("hotelIdInput").value;
-        
+        // 正則式
         if(!/^\d+$/.test(id) || parseInt(id) <=0) {
             alert("請輸入正整數");
             return;

@@ -2,7 +2,7 @@ import urllib.request
 import json
 import csv
 
-# === Step 1. 下載 HTML ===
+# Step1. 下載 HTML 
 url_ch = "https://resources-wehelp-taiwan-b986132eca78c0b5eeb736fc03240c2ff8b7116.gitlab.io/hotels-ch"
 url_en = "https://resources-wehelp-taiwan-b986132eca78c0b5eeb736fc03240c2ff8b7116.gitlab.io/hotels-en"
 
@@ -16,7 +16,7 @@ hotels_ch = fetch_json(url_ch)
 hotels_en = fetch_json(url_en)
 
 
-# === Step 3. 合併中英文資料 ===
+# Step3. 合併中英文資料
 en_map = {h["_id"]: h for h in hotels_en}
 merged = []
 
@@ -30,7 +30,7 @@ for h in hotels_ch:
     })
 
 
-# === Step 4. 輸出 hotels.json ===
+# Step4. 輸出 hotels.json 
 import json
 
 with open("hotels.json", "w", encoding="utf-8", newline="") as f:
